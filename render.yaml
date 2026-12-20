@@ -1,0 +1,29 @@
+# Despliegue en Render (Blueprint): crea la base de datos PostgreSQL y el backend.
+# En Render: New → Blueprint → elegir este repositorio.
+databases:
+  - name: motorcentro-db
+    databaseName: motorcentro
+    plan: free
+
+services:
+  - type: web
+    name: motorcentro-api
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install && npx prisma migrate deploy
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: motorcentro-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 8h
+      - key: CORS_ORIGIN
+        sync: false   # se completa en Render con la URL de Vercel

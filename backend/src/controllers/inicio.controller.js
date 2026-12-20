@@ -64,7 +64,7 @@ export async function indiceApi(_req, res) {
 // GET / → página HTML
 export async function paginaInicio(_req, res) {
   const db = await estadoBaseDatos();
-  const frontend = env.corsOrigin;
+  const frontend = env.corsOrigins[0];
   const filas = ENDPOINTS.map(([metodo, ruta, desc, acceso]) => {
     const enlazable = metodo === 'GET' && acceso === 'Público' && !ruta.includes(':');
     const rutaHtml = enlazable ? `<a href="${ruta}">${ruta}</a>` : escapar(ruta);

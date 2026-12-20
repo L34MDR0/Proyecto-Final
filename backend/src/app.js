@@ -8,7 +8,7 @@ import { notFound, errorHandler } from './middlewares/errorHandler.js';
 
 const app = express();
 
-app.use(cors({ origin: env.corsOrigin }));
+app.use(cors({ origin: env.corsOrigins }));
 app.use(express.json({ limit: '1mb' }));
 
 // Página de inicio del backend y del índice de la API
