@@ -1,0 +1,146 @@
+/* =========================================================
+   Estilos nuevos de la Fase 2 (páginas que no existían en el
+   prototipo HTML: catálogo con filtros, detalle, login, formularios)
+   ========================================================= */
+
+/* ---------- SITIO PÚBLICO ---------- */
+.site .catalog-filters {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+.site .catalog-filters input,
+.site .catalog-filters select {
+  min-height: 48px;
+  padding: 0 16px;
+  border: 1px solid var(--gray-border);
+  border-radius: 10px;
+  font: inherit;
+  background: #fff;
+}
+.site .catalog-filters input:focus,
+.site .catalog-filters select:focus { outline: 2px solid var(--gold); border-color: var(--gold); }
+.site .state-msg { padding: 24px 0; color: var(--gray-text); }
+.site .state-msg.error { color: #c0392b; }
+.site .product-badge.agotado { background: #8a8f98; color: #fff; }
+.site .pagination { display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: 32px; }
+.site .pagination button {
+  min-height: 40px; padding: 0 16px; border-radius: 8px; border: 1px solid var(--gray-border);
+  background: #fff; cursor: pointer; font: inherit;
+}
+.site .pagination button:disabled { opacity: .45; cursor: default; }
+
+.site .product-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.site .product-detail-image { background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.site .product-detail-image img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; }
+.site .product-detail-gallery { display: grid; gap: 12px; }
+.site .product-thumbs { display: flex; gap: 10px; flex-wrap: wrap; }
+.site .product-thumbs button {
+  width: 76px; height: 76px; padding: 4px; border: 2px solid transparent; border-radius: 10px;
+  background: #fff; box-shadow: var(--shadow); cursor: pointer; opacity: .7; transition: opacity .2s, border-color .2s;
+}
+.site .product-thumbs button:hover { opacity: 1; }
+.site .product-thumbs button.active { border-color: var(--gold); opacity: 1; }
+.site .product-thumbs img { width: 100%; height: 100%; object-fit: contain; }
+.site .detail-ideal { background: #f8f9fa; border-left: 4px solid var(--gold); padding: 10px 14px; border-radius: 6px; }
+.site .product-detail-info { display: grid; gap: 14px; }
+.site .product-detail-info h1 { color: var(--navy); font-size: clamp(28px, 4vw, 40px); line-height: 1.15; }
+.site .back-link { color: var(--gray-text); font-size: 14px; }
+.site .detail-meta { color: var(--gray-text); font-size: 14px; }
+.site .detail-buy { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.site .detail-buy .price strong { font-size: 28px; color: var(--navy); }
+.site .stock-pill { padding: 6px 12px; border-radius: 99px; font-size: 13px; font-weight: 700; }
+.site .stock-pill.ok { background: #e3f6ec; color: var(--green-dark); }
+.site .stock-pill.no { background: #f1f2f4; color: var(--gray-text); }
+
+@media (max-width: 850px) {
+  .site .catalog-filters { grid-template-columns: 1fr; }
+  .site .product-detail-grid { grid-template-columns: 1fr; gap: 24px; }
+}
+
+/* ---------- PANEL ADMINISTRADOR ---------- */
+.admin .content > .panel { margin-top: 22px; }
+.admin .demo-banner {
+  margin: 0 0 18px; padding: 10px 14px; border-radius: 10px;
+  background: var(--gold-soft); color: #6b5200; font-size: 14px;
+}
+.admin .badge.danger { background: #fde8e8; color: var(--red); }
+.admin .text-danger { display: block; color: var(--red); }
+
+.admin .btn-ghost, .admin .btn-small {
+  border: 1px solid var(--line); background: #fff; color: var(--text);
+  padding: 10px 14px; border-radius: 10px; cursor: pointer; font: inherit; font-weight: 600;
+}
+.admin .btn-small { padding: 6px 12px; font-size: 13px; }
+.admin .btn-small:disabled, .admin .btn-primary:disabled { opacity: .5; cursor: default; }
+.admin button.btn-primary { border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.admin .profile .btn-ghost { margin-left: 8px; padding: 6px 10px; font-size: 13px; }
+
+.admin .toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; align-items: center; }
+.admin .toolbar input[type='search'] { flex: 1 1 260px; }
+.admin .toolbar input, .admin .toolbar select,
+.admin .form-grid input, .admin .form-grid select, .admin .form-grid textarea {
+  width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px;
+  font: inherit; color: var(--text); background: #fff;
+}
+.admin .toolbar select, .admin .toolbar label input { width: auto; }
+.admin .toolbar label { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; }
+.admin input:focus, .admin select:focus, .admin textarea:focus { outline: 2px solid var(--gold); border-color: var(--gold); }
+
+.admin .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+.admin .form-grid label { display: grid; gap: 6px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.admin .form-grid .full { grid-column: 1 / -1; }
+.admin .form-grid .has-error input, .admin .form-grid .has-error select { border-color: var(--red); }
+.admin .form-grid .has-error small { color: var(--red); font-weight: 500; }
+.admin label.check { display: flex !important; align-items: center; gap: 8px; }
+.admin label.check input { width: auto; }
+.admin .form-actions { display: flex; justify-content: flex-end; gap: 10px; }
+.admin .form-error { color: var(--red); margin: 0; }
+.admin .form-msg { color: var(--green); margin: 0; }
+.admin .row-actions { white-space: nowrap; }
+.admin .row-actions a, .admin .row-actions button {
+  background: none; border: 0; padding: 0 6px; color: var(--navy-2); cursor: pointer; font: inherit; font-weight: 600;
+}
+.admin .qty { width: 70px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; }
+.admin .sale-total { display: flex; flex-direction: column; justify-content: center; }
+.admin .sale-total span { color: var(--muted); font-size: 13px; }
+.admin .sale-total strong { font-size: 26px; color: var(--navy); }
+
+.admin .login-page { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: var(--navy); }
+.admin .login-card {
+  width: min(400px, 100%); display: grid; gap: 14px; padding: 32px;
+  background: #fff; border-radius: 20px; box-shadow: var(--shadow);
+}
+.admin .login-card .brand { margin-bottom: 8px; }
+.admin .login-card .brand h1 { color: var(--navy); font-size: 20px; margin: 0; }
+.admin .login-card .brand p { color: var(--muted); margin: 0; }
+.admin .login-card label { display: grid; gap: 6px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.admin .login-card input { padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px; font: inherit; }
+
+@media (max-width: 760px) {
+  .admin .form-grid { grid-template-columns: 1fr; }
+}
+
+/* Nueva venta: el detalle necesita más ancho que el buscador */
+.admin .grid-two.sale-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+@media (max-width: 1100px) { .admin .grid-two.sale-grid { grid-template-columns: 1fr; } }
+.admin .sale-grid table { min-width: 0; }
+.admin .sale-grid th, .admin .sale-grid td { padding-left: 8px; padding-right: 8px; }
+
+/* Menú móvil (en el prototipo el menú se ocultaba sin alternativa) */
+.site .menu-toggle { display: none; }
+.site .header-content { position: relative; }
+@media (max-width: 1050px) {
+  .site .menu-toggle {
+    display: grid; place-items: center; width: 44px; height: 44px; margin-left: auto;
+    border: 1px solid var(--gray-border); border-radius: 10px; background: #fff;
+    font-size: 20px; color: var(--navy); cursor: pointer;
+  }
+  .site .nav.nav-open {
+    display: flex; flex-direction: column; gap: 4px;
+    position: absolute; top: 100%; left: 0; right: 0; padding: 12px 4%;
+    background: #fff; border-bottom: 1px solid var(--gray-border); box-shadow: var(--shadow);
+  }
+  .site .nav.nav-open a { padding: 10px 0; }
+}

@@ -1,0 +1,1499 @@
+/* Estilos originales de la Fase 1, encapsulados bajo ".site" para que no choquen entre el sitio público y el panel admin. */
+
+.site, .site * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.site {
+    scroll-behavior: smooth;
+}
+
+.site {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f8fa;
+    color: #171717;
+    line-height: 1.6;
+}
+
+.site img {
+    display: block;
+    max-width: 100%;
+}
+
+.site a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.site .container {
+    width: min(1180px, 92%);
+    margin: auto;
+}
+/* ================================
+   VARIABLES
+================================ */
+.site {
+
+    --navy: #101b32;
+    --navy-soft: #162441;
+
+    --black: #111111;
+
+    --gold: #e7ad18;
+    --gold-dark: #c89108;
+
+    --green: #19a95b;
+    --green-dark: #118345;
+
+    --white: #ffffff;
+
+    --gray-bg: #f4f5f7;
+    --gray-text: #69707d;
+    --gray-border: #e3e6ea;
+
+    --radius: 18px;
+
+    --shadow:
+        0 12px 30px
+        rgba(0, 0, 0, 0.08);
+}
+/* ================================
+   BOTONES
+================================ */
+.site .btn {
+
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    min-height: 48px;
+
+    padding: 0 24px;
+
+    border-radius: 10px;
+
+    font-weight: 700;
+
+    transition:
+        transform .2s ease,
+        background .2s ease,
+        box-shadow .2s ease;
+
+}
+
+.site .btn:hover {
+
+    transform: translateY(-2px);
+
+}
+
+.site .btn-primary {
+
+    background: var(--gold);
+
+    color: #111;
+
+    box-shadow:
+        0 7px 18px
+        rgba(231, 173, 24, .23);
+
+}
+
+.site .btn-primary:hover {
+
+    background: var(--gold-dark);
+
+}
+
+.site .btn-outline {
+
+    border:
+        1px solid
+        rgba(255, 255, 255, .45);
+
+    color: white;
+
+}
+
+.site .btn-outline:hover {
+
+    background:
+        rgba(255, 255, 255, .10);
+
+}
+
+.site .btn-whatsapp {
+
+    background: var(--green);
+
+    color: white;
+
+}
+
+.site .btn-whatsapp:hover {
+
+    background: var(--green-dark);
+
+}
+/* ================================
+   HEADER
+================================ */
+.site .header {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background:
+        rgba(255, 255, 255, .96);
+
+    border-bottom:
+        1px solid var(--gray-border);
+
+    backdrop-filter: blur(14px);
+
+}
+
+.site .header-content {
+
+    min-height: 76px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+}
+
+.site .logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+}
+
+.site .logo-icon {
+
+    width: 47px;
+
+    height: 47px;
+
+    display: grid;
+
+    place-items: center;
+
+    background: var(--navy);
+
+    color: var(--gold);
+
+    border-radius: 50%;
+
+    font-weight: 900;
+
+    font-size: 13px;
+
+    border:
+        3px solid
+        var(--gold);
+
+}
+
+.site .logo-text {
+
+    display: flex;
+
+    flex-direction: column;
+
+    line-height: 1.1;
+
+}
+
+.site .logo-text strong {
+
+    color: var(--navy);
+
+    font-size: 17px;
+
+    letter-spacing: .4px;
+
+}
+
+.site .logo-text span {
+
+    color: var(--gold-dark);
+
+    font-weight: 900;
+
+    font-size: 14px;
+
+    letter-spacing: 2px;
+
+}
+
+.site .nav {
+
+    display: flex;
+
+    gap: 26px;
+
+}
+
+.site .nav a {
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    color: #3e4551;
+
+    position: relative;
+
+}
+
+.site .nav a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -8px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--gold);
+
+    transition: width .25s ease;
+
+}
+
+.site .nav a:hover::after {
+
+    width: 100%;
+
+}
+/* ================================
+   HERO
+================================ */
+.site .hero {
+
+    min-height: 650px;
+
+    background:
+
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(231, 173, 24, .13),
+            transparent 30%
+        ),
+
+        linear-gradient(
+            135deg,
+            #0c1527,
+            #172844
+        );
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    overflow: hidden;
+
+}
+
+.site .hero-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    align-items: center;
+
+    gap: 65px;
+
+    padding:
+        75px 0;
+
+}
+
+.site .hero-label {
+
+    display: inline-block;
+
+    color: var(--gold);
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+
+    font-weight: 800;
+
+    font-size: 12px;
+
+    margin-bottom: 18px;
+
+}
+
+.site .hero h1 {
+
+    font-size:
+        clamp(40px, 5vw, 66px);
+
+    line-height: 1.02;
+
+    max-width: 650px;
+
+    margin-bottom: 25px;
+
+}
+
+.site .hero h1 span {
+
+    color: var(--gold);
+
+}
+
+.site .hero-content > p {
+
+    color: #ccd3de;
+
+    max-width: 590px;
+
+    font-size: 17px;
+
+    margin-bottom: 32px;
+
+}
+
+.site .hero-buttons {
+
+    display: flex;
+
+    gap: 14px;
+
+    flex-wrap: wrap;
+
+}
+
+.site .hero-stats {
+
+    margin-top: 46px;
+
+    display: flex;
+
+    gap: 45px;
+
+}
+
+.site .stat {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.site .stat strong {
+
+    color: var(--gold);
+
+    font-size: 24px;
+
+}
+
+.site .stat span {
+
+    color: #adb6c5;
+
+    font-size: 13px;
+
+}
+
+.site .hero-image {
+
+    position: relative;
+
+}
+
+.site .hero-image-box {
+
+    position: relative;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow:
+
+        0 30px 70px
+        rgba(0,0,0,.30);
+
+}
+
+.site .hero-image-box img {
+
+    width: 100%;
+
+    height: 470px;
+
+    object-fit: cover;
+
+}
+
+.site .hero-badge {
+
+    position: absolute;
+
+    left: 22px;
+
+    bottom: 22px;
+
+    background:
+        rgba(15, 27, 49, .93);
+
+    padding:
+        14px 18px;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.site .hero-badge strong {
+
+    color: var(--gold);
+
+}
+
+.site .hero-badge span {
+
+    color: white;
+
+    font-size: 13px;
+
+}
+/* ================================
+   BENEFICIOS
+================================ */
+.site .benefits {
+
+    margin-top: -30px;
+
+    position: relative;
+
+    z-index: 10;
+
+}
+
+.site .benefits-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    background: white;
+
+    border-radius: 18px;
+
+    box-shadow: var(--shadow);
+
+    overflow: hidden;
+
+}
+
+.site .benefit-card {
+
+    padding: 28px;
+
+    display: flex;
+
+    gap: 16px;
+
+    align-items: flex-start;
+
+}
+
+.site .benefit-card:not(:last-child) {
+
+    border-right:
+        1px solid
+        var(--gray-border);
+
+}
+
+.site .benefit-icon {
+
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 12px;
+
+    display: grid;
+
+    place-items: center;
+
+    background:
+        rgba(231, 173, 24, .15);
+
+    color: var(--gold-dark);
+
+    font-weight: 900;
+
+}
+
+.site .benefit-card h3 {
+
+    color: var(--navy);
+
+    font-size: 16px;
+
+    margin-bottom: 4px;
+
+}
+
+.site .benefit-card p {
+
+    color: var(--gray-text);
+
+    font-size: 13px;
+
+}
+/* ================================
+   SECCIONES
+================================ */
+.site .section {
+
+    padding:
+        95px 0;
+
+}
+
+.site .section-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: end;
+
+    gap: 50px;
+
+    margin-bottom: 45px;
+
+}
+
+.site .section-label {
+
+    color: var(--gold-dark);
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1.7px;
+
+    font-size: 12px;
+
+}
+
+.site .section-header h2, .site .about h2 {
+
+    font-size:
+        clamp(31px, 4vw, 46px);
+
+    color: var(--navy);
+
+    line-height: 1.1;
+
+    margin-top: 7px;
+
+}
+
+.site .section-header > p {
+
+    max-width: 420px;
+
+    color: var(--gray-text);
+
+}
+/* ================================
+   CATEGORIAS
+================================ */
+.site .categories {
+
+    background: #f7f8fa;
+
+}
+
+.site .categories-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 23px;
+
+}
+
+.site .category-card {
+
+    background: white;
+
+    border-radius: var(--radius);
+
+    overflow: hidden;
+
+    box-shadow:
+        0 7px 22px
+        rgba(0,0,0,.055);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+
+}
+
+.site .category-card:hover {
+
+    transform:
+        translateY(-6px);
+
+    box-shadow: var(--shadow);
+
+}
+
+.site .category-image {
+
+    height: 210px;
+
+    overflow: hidden;
+
+    background: #eee;
+
+}
+
+.site .category-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform .35s ease;
+
+}
+
+.site .category-card:hover img {
+
+    transform: scale(1.05);
+
+}
+
+.site .category-content {
+
+    padding: 21px;
+
+}
+
+.site .category-content h3 {
+
+    color: var(--navy);
+
+    margin-bottom: 8px;
+
+}
+
+.site .category-content span {
+
+    color: var(--gold-dark);
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+}
+/* ================================
+   PRODUCTOS
+================================ */
+.site .products-section {
+
+    background: white;
+
+}
+
+.site .products-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 22px;
+
+}
+
+.site .product-card {
+
+    background: #fff;
+
+    border:
+        1px solid
+        var(--gray-border);
+
+    border-radius: 17px;
+
+    overflow: hidden;
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+
+}
+
+.site .product-card:hover {
+
+    transform:
+        translateY(-7px);
+
+    box-shadow: var(--shadow);
+
+}
+
+.site .product-image {
+
+    height: 240px;
+
+    background:
+        #f6f6f6;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.site .product-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    padding: 17px;
+
+}
+
+.site .product-badge {
+
+    position: absolute;
+
+    top: 13px;
+
+    left: 13px;
+
+    z-index: 2;
+
+    background: var(--gold);
+
+    padding:
+        6px 10px;
+
+    border-radius: 7px;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+}
+
+.site .product-badge.secondary {
+
+    background: var(--green);
+
+    color: white;
+
+}
+
+.site .product-info {
+
+    padding: 19px;
+
+}
+
+.site .product-category {
+
+    color: var(--gold-dark);
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+.site .product-info h3 {
+
+    color: var(--navy);
+
+    font-size: 19px;
+
+    margin:
+        5px 0 8px;
+
+}
+
+.site .product-description {
+
+    color: var(--gray-text);
+
+    font-size: 13px;
+
+    min-height: 62px;
+
+}
+
+.site .product-features {
+
+    margin:
+        16px 0;
+
+    list-style: none;
+
+    display: grid;
+
+    gap: 4px;
+
+}
+
+.site .product-features li {
+
+    font-size: 12px;
+
+    color: #505967;
+
+}
+
+.site .product-features li::before {
+
+    content: "✓";
+
+    color: var(--green);
+
+    margin-right: 7px;
+
+    font-weight: 900;
+
+}
+
+.site .product-footer {
+
+    margin-top: 20px;
+
+    padding-top: 17px;
+
+    border-top:
+        1px solid
+        var(--gray-border);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+.site .price {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.site .price small {
+
+    color: var(--gray-text);
+
+    font-size: 10px;
+
+}
+
+.site .price strong {
+
+    color: var(--navy);
+
+    font-size: 18px;
+
+}
+
+.site .price .consult-price {
+
+    font-size: 13px;
+
+}
+
+.site .product-whatsapp {
+
+    background: var(--green);
+
+    color: white;
+
+    padding:
+        9px 13px;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    transition:
+        background .2s ease;
+
+}
+
+.site .product-whatsapp:hover {
+
+    background:
+        var(--green-dark);
+
+}
+
+.site .products-more {
+
+    text-align: center;
+
+    margin-top: 45px;
+
+}
+/* ================================
+   NOSOTROS
+================================ */
+.site .about {
+
+    background: var(--gray-bg);
+
+}
+
+.site .about-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 65px;
+
+    align-items: center;
+
+}
+
+.site .about-image img {
+
+    width: 100%;
+
+    height: 500px;
+
+    object-fit: cover;
+
+    border-radius: 22px;
+
+    box-shadow: var(--shadow);
+
+}
+
+.site .about-content p {
+
+    margin-top: 20px;
+
+    color: var(--gray-text);
+
+}
+
+.site .about-points {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 14px;
+
+    margin:
+        28px 0;
+
+}
+
+.site .about-points div {
+
+    font-weight: 700;
+
+    color: #3c4350;
+
+}
+
+.site .about-points span {
+
+    color: var(--green);
+
+    margin-right: 7px;
+
+}
+/* ================================
+   CONTACTO
+================================ */
+.site .contact {
+
+    padding:
+        90px 0;
+
+    background: white;
+
+}
+
+.site .contact-box {
+
+    background:
+
+        linear-gradient(
+            135deg,
+            var(--navy),
+            #21395f
+        );
+
+    padding:
+        50px;
+
+    border-radius: 24px;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 45px;
+
+}
+
+.site .contact-label {
+
+    color: var(--gold);
+
+    font-size: 12px;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+
+}
+
+.site .contact-content h2 {
+
+    font-size:
+        clamp(30px, 4vw, 45px);
+
+    margin:
+        7px 0 10px;
+
+}
+
+.site .contact-content p {
+
+    color: #c7d0de;
+
+}
+
+.site .contact-buttons {
+
+    display: flex;
+
+    gap: 15px;
+
+}
+
+.site .contact-number {
+
+    min-width: 180px;
+
+    background: white;
+
+    color: var(--navy);
+
+    border-radius: 13px;
+
+    padding:
+        14px 18px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    transition:
+        transform .2s ease;
+
+}
+
+.site .contact-number:hover {
+
+    transform:
+        translateY(-3px);
+
+}
+
+.site .contact-number span {
+
+    color: var(--green);
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+}
+/* ================================
+   FOOTER
+================================ */
+.site .footer {
+
+    background:
+        #0b1322;
+
+    color:
+        #b7c0cd;
+
+    padding-top:
+        65px;
+
+}
+
+.site .footer-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        2fr 1fr 1fr;
+
+    gap: 60px;
+
+    padding-bottom:
+        55px;
+
+}
+
+.site .footer-logo {
+
+    color: white;
+
+    font-size: 21px;
+
+    font-weight: 900;
+
+    margin-bottom: 15px;
+
+}
+
+.site .footer-logo span {
+
+    color: var(--gold);
+
+}
+
+.site .footer-grid p {
+
+    max-width: 420px;
+
+    font-size: 14px;
+
+    margin-bottom: 7px;
+
+}
+
+.site .footer-grid h4 {
+
+    color: white;
+
+    margin-bottom: 17px;
+
+}
+
+.site .footer-grid a {
+
+    display: block;
+
+    font-size: 14px;
+
+    margin-bottom: 8px;
+
+}
+
+.site .footer-grid a:hover {
+
+    color: var(--gold);
+
+}
+
+.site .footer-bottom {
+
+    border-top:
+        1px solid
+        rgba(255,255,255,.09);
+
+    padding:
+        20px 0;
+
+    font-size: 12px;
+
+}
+/* ================================
+   WHATSAPP FLOTANTE
+================================ */
+.site .floating-whatsapp {
+
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    width: 58px;
+
+    height: 58px;
+
+    border-radius: 50%;
+
+    display: grid;
+
+    place-items: center;
+
+    background: var(--green);
+
+    color: white;
+
+    font-size: 24px;
+
+    box-shadow:
+        0 10px 30px
+        rgba(0,0,0,.20);
+
+    z-index: 100;
+
+    transition:
+        transform .2s ease;
+
+}
+
+.site .floating-whatsapp:hover {
+
+    transform:
+        scale(1.08);
+
+}
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 1050px) {
+.site .products-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+.site .nav {
+
+        display: none;
+
+    }
+
+
+}
+
+@media (max-width: 850px) {
+.site .hero-grid, .site .about-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+.site .hero {
+
+        min-height: auto;
+
+    }
+
+.site .benefits-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+.site .benefit-card:not(:last-child) {
+
+        border-right: none;
+
+        border-bottom:
+            1px solid
+            var(--gray-border);
+
+    }
+
+.site .categories-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+.site .contact-box {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+.site .footer-grid {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+
+}
+
+@media (max-width: 600px) {
+.site .header-whatsapp {
+
+        display: none;
+
+    }
+
+.site .hero-grid {
+
+        padding:
+            55px 0;
+
+    }
+
+.site .hero h1 {
+
+        font-size: 41px;
+
+    }
+
+.site .hero-stats {
+
+        gap: 25px;
+
+        flex-wrap: wrap;
+
+    }
+
+.site .hero-image-box img {
+
+        height: 330px;
+
+    }
+
+.site .section {
+
+        padding:
+            70px 0;
+
+    }
+
+.site .section-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+    }
+
+.site .categories-grid, .site .products-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+.site .product-image {
+
+        height: 300px;
+
+    }
+
+.site .about-points {
+
+        grid-template-columns: 1fr;
+
+    }
+
+.site .contact-box {
+
+        padding:
+            32px 25px;
+
+    }
+
+.site .contact-buttons {
+
+        width: 100%;
+
+        flex-direction: column;
+
+    }
+
+.site .contact-number {
+
+        width: 100%;
+
+    }
+
+.site .footer-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+    }
+
+
+}
