@@ -30,6 +30,14 @@ async function request(path, { method = 'GET', body, params } = {}) {
 
   // Formato estándar de la API: { ok, data, meta } o { ok: false, error: { code, message, details } }
   const json = await res.json().catch(() => null);
+
+  // Sesión vencida o token inválido: se cierra la sesión y se vuelve al login
+  if (res.status === 401 && token && path !== '/auth/login') {
+    localStorage.removeItem('mcp_token');
+    localStorage.removeItem('mcp_user');
+    window.location.assign('/admin/login');
+  }
+
   if (!res.ok || !json?.ok) {
     const err = json?.error || {};
     throw new ApiError(res.status, err.code || 'ERROR', err.message || 'No se pudo conectar con el servidor', err.details);

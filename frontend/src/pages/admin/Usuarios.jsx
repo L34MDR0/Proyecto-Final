@@ -59,6 +59,7 @@ export default function Usuarios() {
     <>
       <Topbar titulo="Usuarios" subtitulo="Registro de las personas que usan el panel y su rol." />
       <DemoBanner show={usuarios.demo} />
+      {usuarios.error && <p className="form-msg">{usuarios.error.message}</p>}
       <section className="grid-two">
         <Panel wide label="ACCESOS" titulo="Usuarios del sistema">
           <div className="table-wrap">

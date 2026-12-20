@@ -46,8 +46,8 @@ export default function App() {
         <Route path="ventas" element={<Ventas />} />
         <Route path="ventas/nueva" element={<NuevaVenta />} />
         <Route path="clientes" element={<Clientes />} />
-        <Route path="reportes" element={<Reportes />} />
-        <Route path="usuarios" element={<Usuarios />} />
+        <Route path="reportes" element={<ProtectedRoute roles={['ADMIN']}><Reportes /></ProtectedRoute>} />
+        <Route path="usuarios" element={<ProtectedRoute roles={['ADMIN']}><Usuarios /></ProtectedRoute>} />
       </Route>
 
       <Route path="*" element={<Navigate to="/" replace />} />

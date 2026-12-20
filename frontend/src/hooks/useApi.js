@@ -1,10 +1,13 @@
 import { useEffect, useState, useCallback } from 'react';
-import { api } from '../services/api.js';
+import { api, ApiError } from '../services/api.js';
 
 /**
  * Carga datos de la API. Si el servidor no responde y se indica `fallback`,
  * usa los datos de ejemplo para que el prototipo siga funcionando.
+ * Si el servidor sí responde con un error (403 sin permiso, 404…), se muestra ese error:
+ * nunca se reemplaza por datos de ejemplo.
  */
+const servidorCaido = (err) => !(err instanceof ApiError) || err.status >= 500;
 export function useApi(path, params, fallback) {
   const [data, setData] = useState(null);
   const [meta, setMeta] = useState(null);
@@ -22,7 +25,7 @@ export function useApi(path, params, fallback) {
       setMeta(res.meta || null);
       setDemo(false);
     } catch (err) {
-      if (fallback !== undefined) {
+      if (fallback !== undefined && servidorCaido(err)) {
         setData(typeof fallback === 'function' ? fallback(params) : fallback);
         setDemo(true);
       } else {

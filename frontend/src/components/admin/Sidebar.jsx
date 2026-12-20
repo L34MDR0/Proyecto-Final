@@ -7,7 +7,7 @@ const MENU = [
   ['/admin/inventario', '▤', 'Inventario'],
   ['/admin/ventas', 'S/', 'Ventas'],
   ['/admin/clientes', '◎', 'Clientes'],
-  ['/admin/reportes', '▥', 'Reportes'],
+  ['/admin/reportes', '▥', 'Reportes', false, 'ADMIN'],
   ['/admin/usuarios', '◉', 'Usuarios', false, 'ADMIN'],
 ];
 
