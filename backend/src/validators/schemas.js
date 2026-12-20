@@ -62,14 +62,15 @@ export const anularSchema = z.object({ motivo: texto(200, 'Indica el motivo de a
 export const clienteSchema = z
   .object({
     tipoDocumento: z.enum(['DNI', 'RUC', 'CE']).default('DNI'),
-    numeroDocumento: z.string().trim().regex(/^\d{8,11}$/, 'Documento no válido'),
+    numeroDocumento: z.string().trim().regex(/^\d+$/, 'Solo se permiten números'),
     nombre: texto(150),
     telefono: opcional(20),
     email: z.string().trim().email('Correo no válido').optional().or(z.literal('')).transform((v) => v || null),
     direccion: opcional(200),
   })
   .refine((c) => c.tipoDocumento !== 'DNI' || c.numeroDocumento.length === 8, { path: ['numeroDocumento'], message: 'El DNI tiene 8 dígitos' })
-  .refine((c) => c.tipoDocumento !== 'RUC' || c.numeroDocumento.length === 11, { path: ['numeroDocumento'], message: 'El RUC tiene 11 dígitos' });
+  .refine((c) => c.tipoDocumento !== 'RUC' || c.numeroDocumento.length === 11, { path: ['numeroDocumento'], message: 'El RUC tiene 11 dígitos' })
+  .refine((c) => c.tipoDocumento !== 'CE' || (c.numeroDocumento.length >= 8 && c.numeroDocumento.length <= 11), { path: ['numeroDocumento'], message: 'El CE tiene entre 8 y 11 dígitos' });
 
 export const proveedorSchema = z.object({
   ruc: z.string().trim().regex(/^\d{11}$/, 'El RUC tiene 11 dígitos'),
