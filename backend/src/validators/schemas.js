@@ -79,6 +79,22 @@ export const proveedorSchema = z.object({
   email: z.string().trim().email('Correo no válido').optional().or(z.literal('')).transform((v) => v || null),
 });
 
+const passwordSegura = z.string().min(8, 'Mínimo 8 caracteres')
+  .regex(/[A-Za-z]/, 'Debe tener al menos una letra').regex(/\d/, 'Debe tener al menos un número');
+
+export const usuarioSchema = z.object({
+  nombre: texto(100),
+  email: z.string().trim().toLowerCase().email('Correo no válido'),
+  rol: z.enum(['ADMIN', 'VENDEDOR', 'ALMACEN'], { errorMap: () => ({ message: 'Rol no válido' }) }),
+  password: passwordSegura,
+  activo: z.boolean().default(true),
+});
+
+// Al editar, la contraseña es opcional (vacía = no se cambia)
+export const usuarioUpdateSchema = usuarioSchema
+  .extend({ password: passwordSegura.optional().or(z.literal('').transform(() => undefined)) })
+  .partial();
+
 export const rangoFechasSchema = z.object({
   desde: z.coerce.date().optional(),
   hasta: z.coerce.date().optional(),

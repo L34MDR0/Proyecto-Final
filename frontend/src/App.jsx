@@ -16,6 +16,7 @@ import Ventas from './pages/admin/Ventas.jsx';
 import NuevaVenta from './pages/admin/NuevaVenta.jsx';
 import Clientes from './pages/admin/Clientes.jsx';
 import Reportes from './pages/admin/Reportes.jsx';
+import Usuarios from './pages/admin/Usuarios.jsx';
 
 export default function App() {
   return (
@@ -46,6 +47,7 @@ export default function App() {
         <Route path="ventas/nueva" element={<NuevaVenta />} />
         <Route path="clientes" element={<Clientes />} />
         <Route path="reportes" element={<Reportes />} />
+        <Route path="usuarios" element={<Usuarios />} />
       </Route>
 
       <Route path="*" element={<Navigate to="/" replace />} />

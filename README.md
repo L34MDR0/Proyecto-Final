@@ -136,6 +136,7 @@ Base: `http://localhost:4000/api`. Las rutas del catálogo son públicas; las de
 | Inventario | `GET /inventario/alertas`, `GET/POST /inventario/movimientos` |
 | Ventas | `GET/POST /ventas`, `GET /ventas/:id`, `PATCH /ventas/:id/anular` |
 | Clientes y proveedores | `GET/POST/PUT /clientes`, `GET/POST/PUT /proveedores` |
+| Usuarios (solo ADMIN) | `GET/POST /usuarios`, `PUT /usuarios/:id` |
 | Reportes | `GET /reportes/resumen`, `/ventas`, `/mas-vendidos`, `/inventario` |
 
 Todas las respuestas tienen el formato `{ ok, data, meta }` o `{ ok: false, error: { code, message, details } }`.

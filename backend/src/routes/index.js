@@ -13,6 +13,7 @@ import * as ventas from '../controllers/ventas.controller.js';
 import * as clientes from '../controllers/clientes.controller.js';
 import * as proveedores from '../controllers/proveedores.controller.js';
 import * as reportes from '../controllers/reportes.controller.js';
+import * as usuarios from '../controllers/usuarios.controller.js';
 
 const router = Router();
 const ADMIN = permitirRoles('ADMIN');
@@ -68,6 +69,11 @@ router.put('/clientes/:id', VENTA, validate(S.clienteSchema), h(clientes.actuali
 router.get('/proveedores', h(proveedores.listar));
 router.post('/proveedores', GESTION, validate(S.proveedorSchema), h(proveedores.crear));
 router.put('/proveedores/:id', GESTION, validate(S.proveedorSchema.partial()), h(proveedores.actualizar));
+
+// ---------- Usuarios (solo administrador) ----------
+router.get('/usuarios', ADMIN, h(usuarios.listar));
+router.post('/usuarios', ADMIN, validate(S.usuarioSchema), h(usuarios.crear));
+router.put('/usuarios/:id', ADMIN, validate(S.usuarioUpdateSchema), h(usuarios.actualizar));
 
 // ---------- Reportes ----------
 router.get('/reportes/resumen', h(reportes.resumen));

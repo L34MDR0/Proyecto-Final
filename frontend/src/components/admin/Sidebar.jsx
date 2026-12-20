@@ -1,4 +1,5 @@
 import { NavLink } from 'react-router-dom';
+import { useAuth } from '../../context/AuthContext.jsx';
 
 const MENU = [
   ['/admin', '▦', 'Dashboard', true],
@@ -7,9 +8,13 @@ const MENU = [
   ['/admin/ventas', 'S/', 'Ventas'],
   ['/admin/clientes', '◎', 'Clientes'],
   ['/admin/reportes', '▥', 'Reportes'],
+  ['/admin/usuarios', '◉', 'Usuarios', false, 'ADMIN'],
 ];
 
 export default function Sidebar({ demo }) {
+  const { user } = useAuth();
+  // Algunas opciones solo se muestran al rol indicado
+  const menu = MENU.filter(([, , , , rol]) => !rol || user?.rol === rol);
   return (
     <aside className="sidebar">
       <div className="brand">
@@ -21,7 +26,7 @@ export default function Sidebar({ demo }) {
       </div>
 
       <nav className="menu" aria-label="Navegación del panel">
-        {MENU.map(([to, icono, label, end]) => (
+        {menu.map(([to, icono, label, end]) => (
           <NavLink key={to} to={to} end={end}>
             {icono} <span>{label}</span>
           </NavLink>
