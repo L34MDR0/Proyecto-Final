@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Archivos temporales de Word / Office
+~$*
+
+# Fotos originales del catálogo (pesan 347 MB). Se suben las fichas .txt
+# y las fotos optimizadas que están en frontend/public/imagenes/productos/
+Productos/**/*.png
+Productos/**/*.jpg
+Productos/**/*.jpeg
+
+# Configuración local del editor y herramientas
+.claude/
+
+# Guía personal para la exposición
+GUIA_EXPOSICION.docx
+DOCUMENTACION/GUIA_EXPOSICION.pdf

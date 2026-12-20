@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motorcentro Pichari | Sistema de Gestión</title>
+  <link rel="stylesheet" href="ADMIN.css" />
+</head>
+
+<body>
+
+  <div class="app-shell">
+
+    <aside class="sidebar">
+
+      <div class="brand">
+
+        <div class="brand-mark">
+          MP
+        </div>
+
+        <div>
+
+          <h1>
+            Motorcentro
+            <br>
+            Pichari
+          </h1>
+
+          <p>
+            Gestión comercial
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <nav
+        class="menu"
+        aria-label="Navegación principal"
+      >
+
+        <a
+          class="active"
+          href="#dashboard"
+        >
+          ▦
+          <span>Dashboard</span>
+        </a>
+
+        <a href="#productos">
+          ◫
+          <span>Productos</span>
+        </a>
+
+        <a href="#inventario">
+          ▤
+          <span>Inventario</span>
+        </a>
+
+        <a href="#ventas">
+          S/
+          <span>Ventas</span>
+        </a>
+
+        <a href="#clientes">
+          ◎
+          <span>Clientes</span>
+        </a>
+
+        <a href="#reportes">
+          ▥
+          <span>Reportes</span>
+        </a>
+
+      </nav>
+
+
+      <div class="sidebar-card">
+
+        <span class="status-dot"></span>
+
+        <div>
+
+          <strong>
+            Sistema activo
+          </strong>
+
+          <small>
+            Prototipo – avance
+          </small>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+
+
+    <main class="content">
+
+      <header class="topbar">
+
+        <div>
+
+          <p class="eyebrow">
+            PROYECTO FINAL INTEGRADOR · AVANCE POST FASE 1
+          </p>
+
+          <h2>
+            Panel de gestión comercial e inventario
+          </h2>
+
+          <p class="subtitle">
+            Prototipo visual del sistema web propuesto
+            para Motorcentro Pichari.
+          </p>
+
+        </div>
+
+
+        <div class="profile">
+
+          <div class="profile-avatar">
+            AD
+          </div>
+
+          <div>
+
+            <strong>
+              Administrador
+            </strong>
+
+            <span>
+              Motorcentro Pichari
+            </span>
+
+          </div>
+
+        </div>
+
+      </header>
+
+
+
+      <!-- =============================== -->
+      <!-- DASHBOARD -->
+      <!-- =============================== -->
+
+      <section
+        id="dashboard"
+        class="stats-grid"
+      >
+
+        <article class="stat-card">
+
+          <div class="stat-icon">
+            ▣
+          </div>
+
+          <div>
+
+            <span>
+              Productos registrados
+            </span>
+
+            <strong>
+              248
+            </strong>
+
+            <small>
+              Catálogo general
+            </small>
+
+          </div>
+
+        </article>
+
+
+        <article class="stat-card">
+
+          <div class="stat-icon">
+            ✓
+          </div>
+
+          <div>
+
+            <span>
+              Stock disponible
+            </span>
+
+            <strong>
+              1,386
+            </strong>
+
+            <small>
+              Unidades registradas
+            </small>
+
+          </div>
+
+        </article>
+
+
+        <article class="stat-card alert-card">
+
+          <div class="stat-icon">
+            !
+          </div>
+
+          <div>
+
+            <span>
+              Stock bajo
+            </span>
+
+            <strong>
+              12
+            </strong>
+
+            <small>
+              Requieren reposición
+            </small>
+
+          </div>
+
+        </article>
+
+
+        <article class="stat-card">
+
+          <div class="stat-icon">
+            S/
+          </div>
+
+          <div>
+
+            <span>
+              Ventas del mes
+            </span>
+
+            <strong>
+              S/ 18,450
+            </strong>
+
+            <small>
+              Resumen ilustrativo
+            </small>
+
+          </div>
+
+        </article>
+
+      </section>
+
+
+
+      <!-- =============================== -->
+      <!-- PRODUCTOS E INVENTARIO -->
+      <!-- =============================== -->
+
+      <section class="grid-two">
+
+        <article
+          id="productos"
+          class="panel panel-wide"
+        >
+
+          <div class="panel-head">
+
+            <div>
+
+              <span class="section-label">
+                PRODUCTOS
+              </span>
+
+              <h3>
+                Productos recientes
+              </h3>
+
+            </div>
+
+
+            <a
+              href="#inventario"
+              class="btn-primary"
+            >
+              + Nuevo producto
+            </a>
+
+          </div>
+
+
+          <div class="table-wrap">
+
+            <table>
+
+              <thead>
+
+                <tr>
+
+                  <th>Producto</th>
+
+                  <th>
+                    Marca / modelo
+                  </th>
+
+                  <th>
+                    Categoría
+                  </th>
+
+                  <th>
+                    Stock
+                  </th>
+
+                  <th>
+                    Precio
+                  </th>
+
+                  <th>
+                    Estado
+                  </th>
+
+                </tr>
+
+              </thead>
+
+
+              <tbody>
+
+                <tr>
+
+                  <td>
+
+                    <strong>
+                      Motosierra 585
+                    </strong>
+
+                    <small>
+                      SKU: MOT-585
+                    </small>
+
+                  </td>
+
+                  <td>
+                    Husqvarna 585
+                  </td>
+
+                  <td>
+                    Motosierras
+                  </td>
+
+                  <td>
+                    8
+                  </td>
+
+                  <td>
+                    S/ 4,850
+                  </td>
+
+                  <td>
+
+                    <span class="badge ok">
+                      Disponible
+                    </span>
+
+                  </td>
+
+                </tr>
+
+
+                <tr>
+
+                  <td>
+
+                    <strong>
+                      Motosierra BON-P-CS55
+                    </strong>
+
+                    <small>
+                      SKU: BON-CS55
+                    </small>
+
+                  </td>
+
+                  <td>
+                    Bonhoeffer 24”
+                  </td>
+
+                  <td>
+                    Motosierras
+                  </td>
+
+                  <td>
+                    3
+                  </td>
+
+                  <td>
+                    S/ 1,250
+                  </td>
+
+                  <td>
+
+                    <span class="badge warn">
+                      Stock bajo
+                    </span>
+
+                  </td>
+
+                </tr>
+
+
+                <tr>
+
+                  <td>
+
+                    <strong>
+                      Generador portátil
+                    </strong>
+
+                    <small>
+                      SKU: GEN-042
+                    </small>
+
+                  </td>
+
+                  <td>
+                    Serie GP
+                  </td>
+
+                  <td>
+                    Generadores
+                  </td>
+
+                  <td>
+                    10
+                  </td>
+
+                  <td>
+                    S/ 2,100
+                  </td>
+
+                  <td>
+
+                    <span class="badge ok">
+                      Disponible
+                    </span>
+
+                  </td>
+
+                </tr>
+
+
+                <tr>
+
+                  <td>
+
+                    <strong>
+                      Cadena de repuesto
+                    </strong>
+
+                    <small>
+                      SKU: REP-CAD20
+                    </small>
+
+                  </td>
+
+                  <td>
+                    20 pulgadas
+                  </td>
+
+                  <td>
+                    Repuestos
+                  </td>
+
+                  <td>
+                    24
+                  </td>
+
+                  <td>
+                    S/ 85
+                  </td>
+
+                  <td>
+
+                    <span class="badge ok">
+                      Disponible
+                    </span>
+
+                  </td>
+
+                </tr>
+
+              </tbody>
+
+            </table>
+
+          </div>
+
+        </article>
+
+
+
+        <article
+          id="inventario"
+          class="panel"
+        >
+
+          <div class="panel-head compact">
+
+            <div>
+
+              <span class="section-label">
+                INVENTARIO
+              </span>
+
+              <h3>
+                Alertas de stock
+              </h3>
+
+            </div>
+
+          </div>
+
+
+          <div class="inventory-list">
+
+            <div class="inventory-item">
+
+              <div>
+
+                <strong>
+                  Motosierra BON-P-CS55
+                </strong>
+
+                <span>
+                  Stock actual: 3 · mínimo: 5
+                </span>
+
+              </div>
+
+              <b>
+                Reponer
+              </b>
+
+            </div>
+
+
+            <div class="inventory-item">
+
+              <div>
+
+                <strong>
+                  Filtro de aire universal
+                </strong>
+
+                <span>
+                  Stock actual: 2 · mínimo: 8
+                </span>
+
+              </div>
+
+              <b>
+                Reponer
+              </b>
+
+            </div>
+
+
+            <div class="inventory-item">
+
+              <div>
+
+                <strong>
+                  Aceite 2T 1L
+                </strong>
+
+                <span>
+                  Stock actual: 4 · mínimo: 10
+                </span>
+
+              </div>
+
+              <b>
+                Reponer
+              </b>
+
+            </div>
+
+          </div>
+
+
+          <a
+            href="#reportes"
+            class="text-link"
+          >
+            Ver reporte de inventario →
+          </a>
+
+        </article>
+
+      </section>
+
+
+
+      <!-- =============================== -->
+      <!-- VENTAS Y KPIS -->
+      <!-- =============================== -->
+
+      <section class="grid-two lower-grid">
+
+        <article
+          id="ventas"
+          class="panel"
+        >
+
+          <div class="panel-head compact">
+
+            <div>
+
+              <span class="section-label">
+                VENTAS
+              </span>
+
+              <h3>
+                Resumen del proceso digital
+              </h3>
+
+            </div>
+
+          </div>
+
+
+          <ol class="process-list">
+
+            <li>
+
+              <span>
+                1
+              </span>
+
+              <div>
+
+                <strong>
+                  Buscar producto
+                </strong>
+
+                <p>
+                  Consulta por código,
+                  nombre, marca o modelo.
+                </p>
+
+              </div>
+
+            </li>
+
+
+            <li>
+
+              <span>
+                2
+              </span>
+
+              <div>
+
+                <strong>
+                  Registrar venta
+                </strong>
+
+                <p>
+                  Se almacena producto,
+                  cantidad, precio y cliente.
+                </p>
+
+              </div>
+
+            </li>
+
+
+            <li>
+
+              <span>
+                3
+              </span>
+
+              <div>
+
+                <strong>
+                  Actualizar stock
+                </strong>
+
+                <p>
+                  El inventario disminuye
+                  automáticamente.
+                </p>
+
+              </div>
+
+            </li>
+
+
+            <li>
+
+              <span>
+                4
+              </span>
+
+              <div>
+
+                <strong>
+                  Generar información
+                </strong>
+
+                <p>
+                  La venta queda disponible
+                  para reportes y análisis.
+                </p>
+
+              </div>
+
+            </li>
+
+          </ol>
+
+        </article>
+
+
+
+        <article
+          id="reportes"
+          class="panel"
+        >
+
+          <div class="panel-head compact">
+
+            <div>
+
+              <span class="section-label">
+                INDICADORES
+              </span>
+
+              <h3>
+                KPIs planteados en la Fase 1
+              </h3>
+
+            </div>
+
+          </div>
+
+
+          <div class="kpi-list">
+
+            <div>
+
+              <span>
+                Tiempo de búsqueda
+              </span>
+
+              <strong>
+                ↓ Reducir
+              </strong>
+
+            </div>
+
+
+            <div>
+
+              <span>
+                Exactitud de inventario
+              </span>
+
+              <strong>
+                ↑ Mejorar
+              </strong>
+
+            </div>
+
+
+            <div>
+
+              <span>
+                Errores de stock
+              </span>
+
+              <strong>
+                ↓ Reducir
+              </strong>
+
+            </div>
+
+
+            <div>
+
+              <span>
+                Ventas registradas
+              </span>
+
+              <strong>
+                ↑ Centralizar
+              </strong>
+
+            </div>
+
+
+            <div>
+
+              <span>
+                Tiempo de atención
+              </span>
+
+              <strong>
+                ↓ Optimizar
+              </strong>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      </section>
+
+
+
+      <!-- =============================== -->
+      <!-- FASE DEL PROYECTO -->
+      <!-- =============================== -->
+
+      <section
+        id="clientes"
+        class="phase-card"
+      >
+
+        <div>
+
+          <span class="section-label">
+            RELACIÓN CON LA FASE 1
+          </span>
+
+          <h3>
+            Del análisis estratégico
+            al prototipo visual
+          </h3>
+
+          <p>
+            La Fase 1 definió el problema,
+            la propuesta de valor,
+            los procesos AS-IS / TO-BE,
+            el Canvas y los KPIs.
+
+            Este avance traduce esas decisiones
+            en una interfaz web preliminar
+            para validar organización,
+            navegación y presentación
+            de la información.
+          </p>
+
+        </div>
+
+
+        <div class="phase-steps">
+
+          <span class="done">
+
+            ✓ Fase 1
+
+            <br>
+
+            <small>
+              Análisis
+            </small>
+
+          </span>
+
+
+          <i></i>
+
+
+          <span class="current">
+
+            2 Avance
+
+            <br>
+
+            <small>
+              Front-end
+            </small>
+
+          </span>
+
+
+          <i></i>
+
+
+          <span>
+
+            3 Próximo
+
+            <br>
+
+            <small>
+              Funcionalidad
+            </small>
+
+          </span>
+
+        </div>
+
+      </section>
+
+
+      <footer>
+
+        <strong>
+          Motorcentro Pichari
+        </strong>
+
+        · La Pampa – Km 109,
+        Madre de Dios
+        · Prototipo académico de avance
+
+      </footer>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
