@@ -1,0 +1,43 @@
+flowchart TB
+  subgraph C["CLIENTE (navegador)"]
+    direction LR
+    U1["Cliente final<br/>PC / celular"]
+    U2["Personal del negocio<br/>Admin · Vendedor · Almacén"]
+  end
+  subgraph F["FRONTEND · React + Vite"]
+    direction LR
+    P1["Módulo público<br/>Inicio · Catálogo · Detalle"]
+    P2["Módulo administrador<br/>Dashboard · Productos · Inventario<br/>Ventas · Clientes · Reportes"]
+    S1["services/api.js<br/>fetch + JWT"]
+    P1 --> S1
+    P2 --> S1
+  end
+  subgraph B["BACKEND · Node.js + Express"]
+    direction LR
+    R["Rutas /api"]
+    M["Middlewares<br/>CORS · JSON · JWT · Roles · Zod"]
+    CT["Controladores"]
+    SV["Servicios<br/>ventas · inventario<br/>(transacciones)"]
+    E["Manejador de errores"]
+    R --> M --> CT --> SV
+    CT -.-> E
+  end
+  subgraph D["DATOS"]
+    direction LR
+    ORM["Prisma ORM<br/>Prisma Client"]
+    DB[("PostgreSQL<br/>8 tablas")]
+    ORM --> DB
+  end
+  W["WhatsApp<br/>wa.me"]
+  U1 --> P1
+  U2 --> P2
+  S1 -- "HTTP/JSON (REST)" --> R
+  SV --> ORM
+  CT --> ORM
+  P1 -. "enlace de consulta" .-> W
+  classDef fe fill:#fff5bf,stroke:#c89108,color:#101b32;
+  classDef be fill:#e3ecf7,stroke:#162441,color:#101b32;
+  classDef db fill:#e3f6ec,stroke:#118345,color:#101b32;
+  class P1,P2,S1 fe;
+  class R,M,CT,SV,E be;
+  class ORM,DB db;

@@ -1,0 +1,25 @@
+sequenceDiagram
+  autonumber
+  actor V as Vendedor
+  participant FE as React (NuevaVenta)
+  participant API as Express /api/ventas
+  participant SV as ventas.service
+  participant DB as PostgreSQL (Prisma)
+  V->>FE: Busca producto y agrega cantidades
+  FE->>API: POST /api/ventas {items, metodoPago, descuento} + JWT
+  API->>API: verificarToken · permitirRoles · validate(Zod)
+  API->>SV: crearVenta(datos, usuarioId)
+  SV->>DB: BEGIN TRANSACTION
+  SV->>DB: Lee productos y valida stock / precio
+  alt Stock insuficiente
+    SV-->>API: ApiError 409 STOCK_INSUFICIENTE
+    API-->>FE: { ok:false, error }
+    FE-->>V: Muestra el mensaje
+  else Stock suficiente
+    SV->>DB: INSERT venta, detalle_venta
+    SV->>DB: UPDATE productos SET stock = stock - n
+    SV->>DB: INSERT movimientos_inventario (SALIDA)
+    SV->>DB: COMMIT
+    API-->>FE: 201 { ok:true, data: venta }
+    FE-->>V: Venta V-000004 registrada
+  end

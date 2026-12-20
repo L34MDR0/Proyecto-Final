@@ -1,0 +1,83 @@
+erDiagram
+  USUARIOS ||--o{ VENTAS : registra
+  USUARIOS ||--o{ MOVIMIENTOS_INVENTARIO : realiza
+  CATEGORIAS ||--o{ PRODUCTOS : agrupa
+  PROVEEDORES |o--o{ PRODUCTOS : abastece
+  CLIENTES |o--o{ VENTAS : realiza
+  VENTAS ||--|{ DETALLE_VENTA : contiene
+  PRODUCTOS ||--o{ DETALLE_VENTA : "se vende en"
+  PRODUCTOS ||--o{ MOVIMIENTOS_INVENTARIO : registra
+  VENTAS |o--o{ MOVIMIENTOS_INVENTARIO : genera
+
+  USUARIOS {
+    int id PK
+    varchar nombre
+    varchar email UK
+    text password_hash
+    enum rol
+    bool activo
+  }
+  CATEGORIAS {
+    int id PK
+    varchar nombre UK
+    varchar slug UK
+    text imagen_url
+  }
+  PROVEEDORES {
+    int id PK
+    char ruc UK
+    varchar razon_social
+    varchar telefono
+  }
+  PRODUCTOS {
+    int id PK
+    varchar sku UK
+    varchar nombre
+    varchar marca
+    varchar modelo
+    decimal costo
+    decimal precio_venta
+    int stock
+    int stock_minimo
+    varchar ubicacion
+    int categoria_id FK
+    int proveedor_id FK
+  }
+  CLIENTES {
+    int id PK
+    varchar tipo_documento
+    varchar numero_documento UK
+    varchar nombre
+    varchar telefono
+  }
+  VENTAS {
+    int id PK
+    varchar codigo UK
+    timestamp fecha
+    decimal subtotal
+    decimal descuento
+    decimal total
+    enum metodo_pago
+    enum estado
+    int cliente_id FK
+    int usuario_id FK
+  }
+  DETALLE_VENTA {
+    int id PK
+    int venta_id FK
+    int producto_id FK
+    int cantidad
+    decimal precio_unitario
+    decimal costo_unitario
+    decimal subtotal
+  }
+  MOVIMIENTOS_INVENTARIO {
+    int id PK
+    int producto_id FK
+    enum tipo
+    int cantidad
+    int stock_anterior
+    int stock_nuevo
+    int venta_id FK
+    int usuario_id FK
+  }

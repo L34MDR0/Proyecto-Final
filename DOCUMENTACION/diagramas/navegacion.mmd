@@ -1,0 +1,32 @@
+flowchart TB
+  subgraph PUB["Sitio público (sin inicio de sesión)"]
+    H["/ Inicio<br/>Hero · Beneficios · Categorías<br/>Destacados · Nosotros · Contacto"]
+    CAT["/catalogo<br/>Buscador + filtro por categoría"]
+    DET["/producto/:id<br/>Detalle, precio y disponibilidad"]
+    WA(["WhatsApp<br/>consulta con código del producto"])
+    H -- "Ver productos / categoría" --> CAT
+    H -- "Producto destacado" --> DET
+    CAT --> DET
+    DET -- "Consultar" --> WA
+    H -- "Consultar" --> WA
+  end
+  subgraph ADM["Panel administrador (requiere sesión)"]
+    L["/admin/login"]
+    DB["/admin<br/>Dashboard"]
+    PR["/admin/productos"]
+    PF["/admin/productos/nuevo<br/>/admin/productos/:id/editar"]
+    INV["/admin/inventario"]
+    VE["/admin/ventas"]
+    NV["/admin/ventas/nueva"]
+    CL["/admin/clientes"]
+    RE["/admin/reportes"]
+    L -- "credenciales válidas" --> DB
+    DB --> PR --> PF
+    DB --> INV
+    DB --> VE --> NV
+    DB --> CL
+    DB --> RE
+    NV -- "venta confirmada" --> VE
+    PF -- "guardar" --> PR
+  end
+  H -. "/admin" .-> L
