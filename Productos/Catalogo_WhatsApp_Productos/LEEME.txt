@@ -1,0 +1,9 @@
+CATÁLOGO DE PRODUCTOS PARA WHATSAPP BUSINESS
+
+Contenido:
+- 5 productos
+- 4 imágenes editadas por producto
+- 1 archivo informacion.txt por producto
+- Total: 20 imágenes editadas
+
+Las imágenes están organizadas dentro de la carpeta de su producto correspondiente.

@@ -1,0 +1,1551 @@
+{
+  "categorias": [
+    {
+      "slug": "generadores",
+      "nombre": "Generadores",
+      "imagenUrl": "/imagenes/productos/lutian-lt5000i-generador-inverter/1.jpg"
+    },
+    {
+      "slug": "motores",
+      "nombre": "Motores estacionarios",
+      "imagenUrl": "/imagenes/productos/bonhoeffer-34hp/1.jpg"
+    },
+    {
+      "slug": "bombas",
+      "nombre": "Bombas y compresores",
+      "imagenUrl": "/imagenes/productos/redbo-rx20-motobomba-3x3/1.jpg"
+    },
+    {
+      "slug": "soldadoras",
+      "nombre": "Soldadoras",
+      "imagenUrl": "/imagenes/productos/redbo-mig135-soldadora-inverter/1.jpg"
+    },
+    {
+      "slug": "motosierras",
+      "nombre": "Motosierras",
+      "imagenUrl": null
+    },
+    {
+      "slug": "herramientas",
+      "nombre": "Herramientas",
+      "imagenUrl": "/imagenes/productos/total-sierra-circular-electrica/1.jpg"
+    },
+    {
+      "slug": "repuestos",
+      "nombre": "Repuestos y accesorios",
+      "imagenUrl": "/imagenes/productos/aceite-2t-sintetico-bonhoeffer-100ml/1.jpg"
+    }
+  ],
+  "productos": [
+    {
+      "sku": "170N",
+      "nombre": "Motor estacionario Bonhoeffer 170N – Eje horizontal",
+      "marca": "Bonhoeffer",
+      "modelo": "170N",
+      "categoria": "motores",
+      "descripcion": "Motor estacionario Bonhoeffer de eje horizontal, diseñado para accionar diferentes tipos de máquinas y equipos compatibles. Cuenta con tanque superior, sistema de arranque manual y eje de salida metálico. Su construcción compacta facilita su integración en equipos de trabajo y aplicaciones de uso general.\n\nIdeal para: Equipos y máquinas que requieran un motor estacionario con eje horizontal, como aplicaciones agrícolas, talleres y maquinaria de trabajo compatible.",
+      "caracteristicas": [
+        "Tipo: Motor estacionario de eje horizontal",
+        "Arranque: Manual mediante cuerda retráctil",
+        "Tanque de combustible superior",
+        "Interruptor de encendido/apagado ON/OFF",
+        "Eje de salida horizontal",
+        "Protector de silenciador metálico",
+        "Carcasa metálica con puntos de fijación en la base"
+      ],
+      "imagenUrl": "/imagenes/productos/bonhoeffer-170n/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/bonhoeffer-170n/1.jpg",
+        "/imagenes/productos/bonhoeffer-170n/2.jpg",
+        "/imagenes/productos/bonhoeffer-170n/3.jpg",
+        "/imagenes/productos/bonhoeffer-170n/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "01_Bonhoeffer_170N"
+    },
+    {
+      "sku": "GENERADOR-BONHOEFFER-14-",
+      "nombre": "Generador portátil Bonhoeffer – 14 HP",
+      "marca": "Bonhoeffer",
+      "modelo": null,
+      "categoria": "generadores",
+      "descripcion": "Generador portátil Bonhoeffer con motor de 14 HP, estructura tubular de protección y ruedas para facilitar el traslado. Diseñado para suministro de energía en trabajos de campo, talleres, viviendas y aplicaciones de respaldo compatibles.\n\nIdeal para: Respaldo eléctrico, talleres, trabajos de campo y equipos compatibles.",
+      "caracteristicas": [
+        "Motor de 14 HP indicado en el equipo",
+        "Estructura tubular metálica",
+        "Sistema de arranque manual retráctil",
+        "Ruedas integradas para transporte",
+        "Tanque superior de combustible"
+      ],
+      "imagenUrl": "/imagenes/productos/generador-bonhoeffer-14-hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/generador-bonhoeffer-14-hp/1.jpg",
+        "/imagenes/productos/generador-bonhoeffer-14-hp/2.jpg",
+        "/imagenes/productos/generador-bonhoeffer-14-hp/3.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "01_Generador_Bonhoeffer_14_HP"
+    },
+    {
+      "sku": "HCCPS26180",
+      "nombre": "Juego de Alicates para Circlips INGCO HCCPS26180 – 4 piezas",
+      "marca": "INGCO",
+      "modelo": "HCCPS26180",
+      "categoria": "herramientas",
+      "descripcion": "Juego de 4 alicates para circlips INGCO, diseñado para instalar y retirar anillos de retención internos y externos. Incluye alicates con puntas rectas y anguladas, presentados en un estuche organizador para facilitar su almacenamiento y transporte. Ideal para trabajos mecánicos, mantenimiento y reparación.",
+      "caracteristicas": [
+        "Juego de 4 alicates para circlips",
+        "Longitud: 180 mm (7\")",
+        "Incluye 2 alicates de punta recta de 180°",
+        "Incluye 2 alicates de punta angulada de 90°",
+        "Mangos con recubrimiento para mejor agarre",
+        "Estuche organizador incluido"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-hccps26180-alicates-circlips/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-hccps26180-alicates-circlips/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "01_INGCO_HCCPS26180_Alicates_Circlips"
+    },
+    {
+      "sku": "LT5000I",
+      "nombre": "Generador inverter a gasolina LUTIAN LT5000i",
+      "marca": "LUTIAN",
+      "modelo": "LT5000i",
+      "categoria": "generadores",
+      "descripcion": "Generador inverter LUTIAN LT5000i diseñado para suministrar energía eléctrica portátil con regulación electrónica. Cuenta con panel de control, salidas AC, puertos USB y modo económico visible, en una estructura compacta protegida por marco tubular.\n\nIdeal para: Respaldo de energía, viviendas, talleres, trabajos de campo y alimentación de equipos compatibles.",
+      "caracteristicas": [
+        "Potencia máxima visible: 3.8 kW",
+        "Voltaje: 220 V",
+        "Frecuencia: 60 Hz",
+        "Puertos USB Type-A y Type-C",
+        "Modo ECON",
+        "Protección de sobrecarga",
+        "Peso neto indicado: 28 kg"
+      ],
+      "imagenUrl": "/imagenes/productos/lutian-lt5000i-generador-inverter/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/lutian-lt5000i-generador-inverter/1.jpg",
+        "/imagenes/productos/lutian-lt5000i-generador-inverter/2.jpg",
+        "/imagenes/productos/lutian-lt5000i-generador-inverter/3.jpg"
+      ],
+      "destacado": true,
+      "carpeta": "01_LUTIAN_LT5000i_Generador_Inverter"
+    },
+    {
+      "sku": "GENERADOR-PETROLERO-REDB",
+      "nombre": "Generador Petrolero Redbo RBP 10500E",
+      "marca": "Redbo",
+      "modelo": "RBP 10500E",
+      "categoria": "generadores",
+      "descripcion": "Generador petrolero Redbo de estructura abierta y robusta, diseñado para respaldo de energía y trabajos donde se requiere una fuente eléctrica portátil. Cuenta con panel de control frontal, ruedas para traslado y sistema de arranque integrado.\n\nIdeal para: Talleres, trabajos de campo, pequeños negocios y respaldo eléctrico.",
+      "caracteristicas": [
+        "Generador petrolero",
+        "Salida AC 220 V visible en el panel",
+        "Frecuencia indicada de 60 Hz",
+        "Panel con tomas, protecciones y controles de encendido",
+        "Estructura tubular y ruedas para transporte"
+      ],
+      "imagenUrl": "/imagenes/productos/generador-petrolero-redbo-rbp-10500e/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/generador-petrolero-redbo-rbp-10500e/1.jpg",
+        "/imagenes/productos/generador-petrolero-redbo-rbp-10500e/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "02_Generador_Petrolero_Redbo_RBP_10500E"
+    },
+    {
+      "sku": "HSGTDC180601",
+      "nombre": "Juego de Destornilladores INGCO HSGTDC180601 – 6 piezas",
+      "marca": "INGCO",
+      "modelo": "HSGTDC180601",
+      "categoria": "herramientas",
+      "descripcion": "Juego de 6 destornilladores INGCO tipo pasante, diseñado para trabajos de montaje, mantenimiento y reparación. Incluye destornilladores planos y Phillips en diferentes medidas, con mangos ergonómicos de buen agarre y varillas metálicas de acero Cr-V.\n\nIdeal para: Trabajos de mecánica, mantenimiento, montaje, reparaciones generales y uso en taller.",
+      "caracteristicas": [
+        "Juego de 6 destornilladores",
+        "Incluye puntas planas y Phillips",
+        "Medidas visibles: SL5.5×75 mm, SL6.5×100 mm, SL8.0×150 mm, PH3×150 mm, PH2×100 mm y PH1×75 mm",
+        "Fabricados en acero Cr-V",
+        "Diseño tipo pasante “Go-Through”",
+        "Mangos ergonómicos con superficie texturizada"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-hsgtdc180601-destornilladores-6pcs/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-hsgtdc180601-destornilladores-6pcs/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "02_INGCO_HSGTDC180601_Destornilladores_6pcs"
+    },
+    {
+      "sku": "REDBO-EJE-HORIZONTAL",
+      "nombre": "Motor a gasolina Redbo de eje horizontal con carro de transporte",
+      "marca": "Redbo",
+      "modelo": "Por confirmar",
+      "categoria": "motores",
+      "descripcion": "Motor a gasolina Redbo de eje horizontal, instalado sobre una estructura metálica con ruedas y asa para facilitar su traslado. Cuenta con tanque superior de combustible, arranque manual y eje de salida horizontal. Adecuado para accionar distintos equipos y maquinarias compatibles en trabajos agrícolas, de taller y uso general.\n\nIdeal para: Maquinaria agrícola, equipos de trabajo, bombas, mezcladoras u otras aplicaciones compatibles que requieran un motor a gasolina con eje horizontal.",
+      "caracteristicas": [
+        "Tipo: Motor a gasolina de eje horizontal",
+        "Sistema de arranque: Manual mediante cuerda retráctil",
+        "Tanque de combustible superior",
+        "Eje de salida horizontal",
+        "Protector metálico del silenciador",
+        "Estructura tubular con asa y ruedas para transporte",
+        "Motor con señales normales de uso y desgaste superficial visibles"
+      ],
+      "imagenUrl": "/imagenes/productos/redbo-eje-horizontal/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/redbo-eje-horizontal/1.jpg",
+        "/imagenes/productos/redbo-eje-horizontal/2.jpg",
+        "/imagenes/productos/redbo-eje-horizontal/3.jpg",
+        "/imagenes/productos/redbo-eje-horizontal/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "02_Redbo_Eje_Horizontal"
+    },
+    {
+      "sku": "RX-20",
+      "nombre": "Motobomba a gasolina Redbo RX-20 – cuerpo 3x3",
+      "marca": "Redbo",
+      "modelo": "RX-20",
+      "categoria": "bombas",
+      "descripcion": "Motobomba a gasolina Redbo montada sobre estructura tubular con ruedas y manillar. Integra motor OHV y cuerpo de bomba metálico marcado 3X3, pensada para trabajos de traslado de agua y uso agrícola.\n\nIdeal para: Riego, drenaje y traslado de agua en trabajos agrícolas y de campo.",
+      "caracteristicas": [
+        "Motor a gasolina OHV",
+        "Cuerpo de bomba metálico marcado 3X3",
+        "Estructura tubular",
+        "Ruedas y manillar para transporte",
+        "Arranque manual"
+      ],
+      "imagenUrl": "/imagenes/productos/redbo-rx20-motobomba-3x3/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/redbo-rx20-motobomba-3x3/1.jpg",
+        "/imagenes/productos/redbo-rx20-motobomba-3x3/2.jpg",
+        "/imagenes/productos/redbo-rx20-motobomba-3x3/3.jpg",
+        "/imagenes/productos/redbo-rx20-motobomba-3x3/4.jpg"
+      ],
+      "destacado": true,
+      "carpeta": "02_Redbo_RX20_Motobomba_3x3"
+    },
+    {
+      "sku": "BONHOEFFER-34HP",
+      "nombre": "Motor a gasolina Bonhoeffer 34 HP OHV de eje horizontal",
+      "marca": "Bonhoeffer",
+      "modelo": "Por confirmar",
+      "categoria": "motores",
+      "descripcion": "Motor a gasolina Bonhoeffer de 34 HP, diseñado para aplicaciones que requieren alta potencia y trabajo continuo. Incorpora tecnología OHV, sistema de filtración de aire de gran tamaño, eje de salida horizontal y sistema de arranque mediante llave. Su construcción robusta permite utilizarlo como unidad motriz en diferentes equipos y maquinarias compatibles.\n\nIdeal para: Maquinaria agrícola, equipos industriales, generadores, bombas, trituradoras y otras máquinas compatibles que requieran un motor estacionario de alta potencia con eje horizontal.",
+      "caracteristicas": [
+        "Tipo: Motor a gasolina de eje horizontal",
+        "Potencia / cilindrada / capacidad: 34 HP",
+        "Tecnología de motor: OHV",
+        "Configuración de cilindros en V visible",
+        "Sistema de arranque mediante llave",
+        "Eje de salida horizontal",
+        "Sistema de filtración de aire de gran tamaño",
+        "Filtro de combustible visible",
+        "Protector y sistema de escape incorporados",
+        "Componentes metálicos y carcasa de protección robusta"
+      ],
+      "imagenUrl": "/imagenes/productos/bonhoeffer-34hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/bonhoeffer-34hp/1.jpg",
+        "/imagenes/productos/bonhoeffer-34hp/2.jpg",
+        "/imagenes/productos/bonhoeffer-34hp/3.jpg",
+        "/imagenes/productos/bonhoeffer-34hp/4.jpg"
+      ],
+      "destacado": true,
+      "carpeta": "03_Bonhoeffer_34HP"
+    },
+    {
+      "sku": "R2000IS-6",
+      "nombre": "Generador Inverter Redbo R2000iS-6",
+      "marca": "Redbo",
+      "modelo": "R2000iS-6",
+      "categoria": "generadores",
+      "descripcion": "Generador inverter portátil Redbo de diseño cerrado y compacto, apropiado para respaldo de energía y alimentación de equipos eléctricos compatibles. Incorpora modo ECO, conexiones auxiliares y asa integrada para transporte.\n\nIdeal para: Viviendas, camping, pequeños negocios y respaldo de equipos eléctricos compatibles.",
+      "caracteristicas": [
+        "Potencia máxima indicada: 2.0 kW",
+        "Potencia específica/nominal indicada: 1.9 kW",
+        "Tecnología inverter",
+        "Modo ECO",
+        "Salida DC 12 V / 8.3 A visible en el panel",
+        "Puerto USB 5 V / 2.1 A visible"
+      ],
+      "imagenUrl": "/imagenes/productos/generador-inverter-redbo-r2000is-6/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/generador-inverter-redbo-r2000is-6/1.jpg",
+        "/imagenes/productos/generador-inverter-redbo-r2000is-6/2.jpg",
+        "/imagenes/productos/generador-inverter-redbo-r2000is-6/3.jpg",
+        "/imagenes/productos/generador-inverter-redbo-r2000is-6/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "03_Generador_Inverter_Redbo_R2000iS-6"
+    },
+    {
+      "sku": "AKMG4101",
+      "nombre": "Juego de Accesorios para Mini Taladro INGCO AKMG4101 – 410 piezas",
+      "marca": "INGCO",
+      "modelo": "AKMG4101",
+      "categoria": "herramientas",
+      "descripcion": "Set de accesorios INGCO para mini taladro y herramienta rotativa, presentado en estuche organizador. Incluye una amplia variedad de accesorios para lijado, pulido, desbaste, perforación, limpieza y trabajos de detalle, organizados en compartimentos para facilitar su almacenamiento y selección.\n\nIdeal para: Trabajos con mini taladro o herramienta rotativa, bricolaje, mantenimiento, pulido, lijado, limpieza, desbaste y trabajos de precisión.",
+      "caracteristicas": [
+        "Set de 410 piezas",
+        "Estuche organizador incluido",
+        "Incluye piedras abrasivas y accesorios de desbaste",
+        "Incluye tambores y piezas para lijado",
+        "Incluye cepillos metálicos y accesorios de limpieza",
+        "Incluye accesorios para pulido y trabajos de precisión"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-akmg4101-accesorios-mini-taladro-410pcs/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-akmg4101-accesorios-mini-taladro-410pcs/1.jpg",
+        "/imagenes/productos/ingco-akmg4101-accesorios-mini-taladro-410pcs/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "03_INGCO_AKMG4101_Accesorios_Mini_Taladro_410pcs"
+    },
+    {
+      "sku": "RB-740EQ",
+      "nombre": "Motor a gasolina Redbo RB-740EQ – 26 HP",
+      "marca": "Redbo",
+      "modelo": "RB-740EQ",
+      "categoria": "motores",
+      "descripcion": "Motor a gasolina Redbo de alta potencia con eje horizontal, diseñado para integrarse en maquinaria y equipos que requieran accionamiento mecánico. Cuenta con sistema de arranque manual y controles visibles de encendido.\n\nIdeal para: Maquinaria agrícola, bombas, equipos estacionarios y aplicaciones mecánicas compatibles.",
+      "caracteristicas": [
+        "Potencia visible: 26 HP",
+        "Motor a gasolina",
+        "Arranque manual",
+        "Selector OFF / ON / START",
+        "Eje de salida metálico horizontal",
+        "Carcasa robusta con ventilación"
+      ],
+      "imagenUrl": "/imagenes/productos/redbo-rb740eq-motor-26hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/redbo-rb740eq-motor-26hp/1.jpg",
+        "/imagenes/productos/redbo-rb740eq-motor-26hp/2.jpg",
+        "/imagenes/productos/redbo-rb740eq-motor-26hp/3.jpg",
+        "/imagenes/productos/redbo-rb740eq-motor-26hp/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "03_Redbo_RB740EQ_Motor_26HP"
+    },
+    {
+      "sku": "BONHOEFFER-24HP",
+      "nombre": "Motor estacionario Bonhoeffer 24 HP OHV de eje horizontal",
+      "marca": "Bonhoeffer",
+      "modelo": "Por confirmar",
+      "categoria": "motores",
+      "descripcion": "Motor estacionario Bonhoeffer de 24 HP, pensado para trabajar como unidad motriz en distintas máquinas y equipos compatibles. Incorpora tecnología OHV, configuración de dos cilindros en V, eje de salida horizontal y sistema de arranque mediante llave. También cuenta con un sistema de filtración de aire de gran tamaño y componentes protegidos para aplicaciones de trabajo exigente.\n\nIdeal para: Maquinaria agrícola, generadores, bombas, trituradoras, equipos industriales y otras máquinas compatibles que necesiten un motor estacionario de 24 HP con eje horizontal.",
+      "caracteristicas": [
+        "Tipo: Motor estacionario de eje horizontal",
+        "Potencia / cilindrada / capacidad: 24 HP",
+        "Tecnología: OHV",
+        "Configuración de dos cilindros en V",
+        "Sistema de arranque mediante llave",
+        "Eje de salida horizontal",
+        "Filtro de aire de gran tamaño",
+        "Filtro de combustible visible",
+        "Sistema de refrigeración auxiliar visible",
+        "Carcasa y protectores de componentes"
+      ],
+      "imagenUrl": "/imagenes/productos/bonhoeffer-24hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/bonhoeffer-24hp/1.jpg",
+        "/imagenes/productos/bonhoeffer-24hp/2.jpg",
+        "/imagenes/productos/bonhoeffer-24hp/3.jpg",
+        "/imagenes/productos/bonhoeffer-24hp/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "04_Bonhoeffer_24HP"
+    },
+    {
+      "sku": "GENERADOR-INVERTER-BONHO",
+      "nombre": "Generador Inverter Bonhoeffer 2000 W",
+      "marca": "Bonhoeffer",
+      "modelo": null,
+      "categoria": "generadores",
+      "descripcion": "Generador inverter portátil Bonhoeffer de 2000 W, compacto y fácil de transportar. Diseñado para brindar energía estable en viviendas, negocios, trabajos de campo, camping y situaciones de respaldo.\n\nIdeal para: Viviendas, pequeños comercios, camping y equipos eléctricos compatibles.",
+      "caracteristicas": [
+        "Potencia indicada: 2000 W",
+        "Tecnología inverter",
+        "Salida AC 220 V visible",
+        "Modo ecológico",
+        "Protección DC",
+        "Conexiones auxiliares/USB visibles",
+        "Asa superior integrada"
+      ],
+      "imagenUrl": "/imagenes/productos/generador-inverter-bonhoeffer-2000w/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/generador-inverter-bonhoeffer-2000w/1.jpg",
+        "/imagenes/productos/generador-inverter-bonhoeffer-2000w/2.jpg",
+        "/imagenes/productos/generador-inverter-bonhoeffer-2000w/3.jpg",
+        "/imagenes/productos/generador-inverter-bonhoeffer-2000w/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "04_Generador_Inverter_Bonhoeffer_2000W"
+    },
+    {
+      "sku": "RWD190F/P",
+      "nombre": "Motor a gasolina Redbo 190F – 16.0 HP",
+      "marca": "Redbo",
+      "modelo": "190F",
+      "categoria": "motores",
+      "descripcion": "Motor a gasolina Redbo 190F con diseño OHV y eje horizontal. Cuenta con tanque metálico superior y arranque manual por cuerda, pensado para accionar diferentes equipos y maquinaria compatibles.\n\nIdeal para: Motobombas, maquinaria agrícola, generadores y otros equipos compatibles con motor de eje horizontal.",
+      "caracteristicas": [
+        "Potencia visible: 16.0 HP",
+        "Tecnología OHV",
+        "Arranque manual",
+        "Tanque metálico superior",
+        "Eje horizontal",
+        "Carcasa de arranque ventilada"
+      ],
+      "imagenUrl": "/imagenes/productos/redbo-190f-motor-16hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/redbo-190f-motor-16hp/1.jpg",
+        "/imagenes/productos/redbo-190f-motor-16hp/2.jpg",
+        "/imagenes/productos/redbo-190f-motor-16hp/3.jpg",
+        "/imagenes/productos/redbo-190f-motor-16hp/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "04_Redbo_190F_Motor_16HP"
+    },
+    {
+      "sku": "TOTAL-ROTOMARTILLO-INDUS",
+      "nombre": "Rotomartillo Eléctrico TOTAL Industrial",
+      "marca": "TOTAL",
+      "modelo": null,
+      "categoria": "herramientas",
+      "descripcion": "Rotomartillo eléctrico TOTAL de línea Industrial, diseñado para trabajos exigentes de perforación y demolición en obra, taller y mantenimiento. Cuenta con empuñadura auxiliar para mejorar el control, selector de función y diseño robusto.\n\nIdeal para: Perforación en concreto, mampostería y trabajos de construcción, mantenimiento y demolición ligera.",
+      "caracteristicas": [
+        "Herramienta eléctrica con cable",
+        "Línea TOTAL Industrial",
+        "Empuñadura auxiliar ajustable",
+        "Selector de modo de trabajo",
+        "Gatillo de accionamiento en el mango principal",
+        "Sistema antivibración indicado en el cuerpo de la herramienta"
+      ],
+      "imagenUrl": "/imagenes/productos/total-rotomartillo-industrial/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/total-rotomartillo-industrial/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "04_TOTAL_Rotomartillo_Industrial"
+    },
+    {
+      "sku": "BONHOEFFER-13HP",
+      "nombre": "Motor estacionario Bonhoeffer 13 HP de eje horizontal",
+      "marca": "Bonhoeffer",
+      "modelo": "Por confirmar",
+      "categoria": "motores",
+      "descripcion": "Motor estacionario Bonhoeffer de 13 HP, equipado con eje de salida horizontal y sistema de arranque manual. Cuenta con tanque superior de combustible, filtro de aire y protector de escape. Diseñado para utilizarse como unidad motriz en diferentes máquinas y equipos compatibles.\n\nIdeal para: Bombas, mezcladoras, equipos agrícolas y otras máquinas compatibles que requieran un motor estacionario de 13 HP con eje horizontal.",
+      "caracteristicas": [
+        "Tipo: Motor estacionario de eje horizontal",
+        "Potencia / cilindrada / capacidad: 13 HP",
+        "Sistema de arranque manual mediante cuerda retráctil",
+        "Tanque de combustible superior",
+        "Filtro de aire con carcasa protectora",
+        "Eje de salida horizontal",
+        "Protector metálico del sistema de escape",
+        "Código visible en el cuerpo: BON 2511254A0345"
+      ],
+      "imagenUrl": "/imagenes/productos/bonhoeffer-13hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/bonhoeffer-13hp/1.jpg",
+        "/imagenes/productos/bonhoeffer-13hp/2.jpg",
+        "/imagenes/productos/bonhoeffer-13hp/3.jpg",
+        "/imagenes/productos/bonhoeffer-13hp/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "05_Bonhoeffer_13HP"
+    },
+    {
+      "sku": "250929A10005",
+      "nombre": "Motor a gasolina Bonhoeffer – 16 HP",
+      "marca": "Bonhoeffer",
+      "modelo": null,
+      "categoria": "motores",
+      "descripcion": "Motor a gasolina Bonhoeffer de 16 HP con diseño OHV, arranque manual y eje horizontal. Su configuración permite utilizarlo como unidad motriz en diferentes equipos agrícolas y mecánicos compatibles.\n\nIdeal para: Maquinaria agrícola, bombas, equipos estacionarios y aplicaciones mecánicas compatibles.",
+      "caracteristicas": [
+        "Potencia visible: 16 HP",
+        "Tecnología OHV",
+        "Arranque manual",
+        "Tanque metálico superior",
+        "Eje de salida horizontal",
+        "Carcasa ventilada"
+      ],
+      "imagenUrl": "/imagenes/productos/bonhoeffer-motor-16hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/bonhoeffer-motor-16hp/1.jpg",
+        "/imagenes/productos/bonhoeffer-motor-16hp/2.jpg",
+        "/imagenes/productos/bonhoeffer-motor-16hp/3.jpg",
+        "/imagenes/productos/bonhoeffer-motor-16hp/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "05_Bonhoeffer_Motor_16HP"
+    },
+    {
+      "sku": "BON-P-GI-3.8KW",
+      "nombre": "Generador Inverter Bonhoeffer BON-P-GI-3.8KW",
+      "marca": "Bonhoeffer",
+      "modelo": "BON-P-GI-3.8KW",
+      "categoria": "generadores",
+      "descripcion": "Generador inverter portátil Bonhoeffer diseñado para suministro de energía en viviendas, comercios, trabajos de campo y situaciones de respaldo. Cuenta con estructura compacta, ruedas y controles integrados.\n\nIdeal para: Viviendas, negocios, talleres, trabajos de campo y respaldo eléctrico.",
+      "caracteristicas": [
+        "Potencia máxima indicada: 3800 W",
+        "Potencia nominal indicada: 3600 W",
+        "Tecnología inverter",
+        "Ruedas integradas",
+        "Asa de transporte",
+        "Sistema de arranque manual"
+      ],
+      "imagenUrl": "/imagenes/productos/generador-inverter-bonhoeffer-bon-p-gi-3-8kw/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/generador-inverter-bonhoeffer-bon-p-gi-3-8kw/1.jpg",
+        "/imagenes/productos/generador-inverter-bonhoeffer-bon-p-gi-3-8kw/2.jpg",
+        "/imagenes/productos/generador-inverter-bonhoeffer-bon-p-gi-3-8kw/3.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "05_Generador_Inverter_Bonhoeffer_BON-P-GI-3.8KW"
+    },
+    {
+      "sku": "TOTAL-SIERRA-CIRCULAR-EL",
+      "nombre": "Sierra Circular Eléctrica TOTAL Industrial",
+      "marca": "TOTAL",
+      "modelo": null,
+      "categoria": "herramientas",
+      "descripcion": "Sierra circular eléctrica TOTAL de uso industrial, diseñada para trabajos de corte en madera y otros materiales compatibles según el disco instalado. Cuenta con empuñadura ergonómica, base metálica de apoyo y protector de disco, brindando un manejo más estable y seguro.\n\nIdeal para: Cortes en madera, trabajos de carpintería, mantenimiento, instalaciones y uso en taller.",
+      "caracteristicas": [
+        "Herramienta eléctrica con cable",
+        "Diseño industrial",
+        "Empuñadura principal ergonómica",
+        "Gatillo de accionamiento con botón de seguridad",
+        "Base metálica de apoyo",
+        "Protector de disco",
+        "Ajuste de base visible"
+      ],
+      "imagenUrl": "/imagenes/productos/total-sierra-circular-electrica/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/total-sierra-circular-electrica/1.jpg",
+        "/imagenes/productos/total-sierra-circular-electrica/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "05_TOTAL_Sierra_Circular_Electrica"
+    },
+    {
+      "sku": "CA15SC-1-10L",
+      "nombre": "Compresor de aire EDON CA15SC-1-10L",
+      "marca": "EDON",
+      "modelo": "CA15SC-1-10L",
+      "categoria": "bombas",
+      "descripcion": "Compresor de aire EDON compacto con tanque horizontal y conjunto motocompresor integrado. Incorpora manómetro, presostato, asa de transporte y conexiones para aire comprimido.\n\nIdeal para: Inflado, soplado, limpieza y trabajos neumáticos ligeros compatibles.",
+      "caracteristicas": [
+        "Voltaje visible: 220 V",
+        "Frecuencia visible: 60 Hz",
+        "Tanque: 10 L",
+        "Manómetro de presión",
+        "Presostato",
+        "Asa de transporte"
+      ],
+      "imagenUrl": "/imagenes/productos/edon-ca15sc-1-10l-compresor/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/edon-ca15sc-1-10l-compresor/1.jpg",
+        "/imagenes/productos/edon-ca15sc-1-10l-compresor/2.jpg",
+        "/imagenes/productos/edon-ca15sc-1-10l-compresor/3.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "06_EDON_CA15SC_1_10L_Compresor"
+    },
+    {
+      "sku": "BON-P-GG-1.3KW",
+      "nombre": "Generador a Gasolina Bonhoeffer BON-P-GG-1.3KW – 5 HP",
+      "marca": "Bonhoeffer",
+      "modelo": "BON-P-GG-1.3KW",
+      "categoria": "generadores",
+      "descripcion": "Generador portátil Bonhoeffer a gasolina, compacto y protegido por estructura tubular metálica. Diseñado para respaldo básico de energía y trabajos ligeros compatibles.\n\nIdeal para: Viviendas, pequeños comercios, trabajos de campo y equipos de bajo consumo compatibles.",
+      "caracteristicas": [
+        "Motor de 5 HP indicado en el equipo",
+        "Potencia indicada: 1.3 kW",
+        "Salida AC 220 V visible",
+        "Voltímetro analógico",
+        "Arranque manual por cuerda",
+        "Estructura tubular metálica"
+      ],
+      "imagenUrl": "/imagenes/productos/generador-bonhoeffer-bon-p-gg-1-3kw-5hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/generador-bonhoeffer-bon-p-gg-1-3kw-5hp/1.jpg",
+        "/imagenes/productos/generador-bonhoeffer-bon-p-gg-1-3kw-5hp/2.jpg",
+        "/imagenes/productos/generador-bonhoeffer-bon-p-gg-1-3kw-5hp/3.jpg",
+        "/imagenes/productos/generador-bonhoeffer-bon-p-gg-1-3kw-5hp/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "06_Generador_Bonhoeffer_BON-P-GG-1.3KW_5HP"
+    },
+    {
+      "sku": "HDCP08168",
+      "nombre": "Alicate de Corte Diagonal INGCO HDCP08168 – 160 mm (6\")",
+      "marca": "INGCO",
+      "modelo": "HDCP08168",
+      "categoria": "herramientas",
+      "descripcion": "Alicate de corte diagonal INGCO diseñado para realizar cortes precisos en cables, alambres y materiales similares. Cuenta con diseño compacto, mordazas de corte diagonal y mangos ergonómicos de doble material para un agarre cómodo y seguro durante el trabajo.\n\nIdeal para: Trabajos eléctricos, mantenimiento, reparación, taller, bricolaje y corte de cables o alambres compatibles.",
+      "caracteristicas": [
+        "Longitud: 160 mm (6\")",
+        "Tipo: alicate de corte diagonal",
+        "Filos diseñados para cortes precisos",
+        "Mangos ergonómicos de doble material",
+        "Diseño compacto y resistente",
+        "Presentación en blíster"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-hdcp08168-alicate-corte-diagonal/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-hdcp08168-alicate-corte-diagonal/1.jpg",
+        "/imagenes/productos/ingco-hdcp08168-alicate-corte-diagonal/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "06_INGCO_HDCP08168_Alicate_Corte_Diagonal"
+    },
+    {
+      "sku": "WG-200I",
+      "nombre": "Generador Soldador Portátil Redbo WG-200i",
+      "marca": "Redbo",
+      "modelo": "WG-200i",
+      "categoria": "generadores",
+      "descripcion": "Equipo portátil Redbo WG-200i diseñado para trabajos de soldadura y salida auxiliar de energía. Cuenta con estructura tubular, ajuste de corriente, interruptor de encendido y conexiones de soldadura identificadas.\n\nIdeal para: Soldadura, mantenimiento, talleres y trabajos móviles de campo.",
+      "caracteristicas": [
+        "Soldador DC portátil",
+        "Voltaje en vacío: 60–70 V",
+        "Voltaje nominal de soldadura: 22–28 V",
+        "Rango de corriente continua: 160 A",
+        "Salida auxiliar: 220 V",
+        "Potencia auxiliar indicada: 1 kW (DC)",
+        "Ajuste de corriente mediante perilla"
+      ],
+      "imagenUrl": "/imagenes/productos/generador-soldador-redbo-wg-200i/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/generador-soldador-redbo-wg-200i/1.jpg",
+        "/imagenes/productos/generador-soldador-redbo-wg-200i/2.jpg",
+        "/imagenes/productos/generador-soldador-redbo-wg-200i/3.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "07_Generador_Soldador_Redbo_WG-200i"
+    },
+    {
+      "sku": "HCLR0130",
+      "nombre": "Tiralíneas de Tiza INGCO HCLR0130 – 30 m con Nivel y Tiza Azul",
+      "marca": "INGCO",
+      "modelo": "HCLR0130",
+      "categoria": "herramientas",
+      "descripcion": "Juego de tiralíneas de tiza INGCO diseñado para realizar trazos rectos y visibles en trabajos de construcción, carpintería e instalación. Incluye carrete de línea de 30 metros, frasco de tiza azul y nivel de burbuja.\n\nIdeal para: Construcción, albañilería, carpintería, instalación de pisos, azulejos, tabiquería y trazado de líneas rectas.",
+      "caracteristicas": [
+        "Longitud de línea: 30 m",
+        "Carrete manual para marcado con tiza",
+        "Incluye nivel de burbuja",
+        "Incluye tiza azul",
+        "Contenido de tiza: 4 oz / 113 g",
+        "Presentación en blíster"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-hclr0130-tiralineas-30m/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-hclr0130-tiralineas-30m/1.jpg",
+        "/imagenes/productos/ingco-hclr0130-tiralineas-30m/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "07_INGCO_HCLR0130_Tiralineas_30m"
+    },
+    {
+      "sku": "100777",
+      "nombre": "Caimanes de repuesto TRUPER CAIMAN-T – 400 A",
+      "marca": "TRUPER",
+      "modelo": "CAIMAN-T",
+      "categoria": "soldadoras",
+      "descripcion": "Juego de caimanes de repuesto TRUPER para cables pasa corriente, cargadores de batería y equipo eléctrico. El empaque indica una capacidad máxima de 400 A.\n\nIdeal para: Reemplazo en cables de arranque, cargadores de batería y equipos eléctricos compatibles.",
+      "caracteristicas": [
+        "Capacidad máxima: 400 A",
+        "Incluye caimán positivo y negativo",
+        "Mordazas metálicas",
+        "Para cables pasa corriente y cargadores de batería"
+      ],
+      "imagenUrl": "/imagenes/productos/truper-caiman-t-400a/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/truper-caiman-t-400a/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "07_TRUPER_Caiman_T_400A"
+    },
+    {
+      "sku": "RB-3000IA",
+      "nombre": "Generador Inverter Redbo RB-3000IA",
+      "marca": "Redbo",
+      "modelo": "RB-3000IA",
+      "categoria": "generadores",
+      "descripcion": "Generador inverter portátil Redbo RB-3000IA, diseñado para suministro de energía en trabajos, emergencias y uso general. Cuenta con estructura tubular de protección y motor a gasolina.\n\nIdeal para: Respaldo eléctrico, trabajos en campo, viviendas, talleres y pequeñas herramientas compatibles.",
+      "caracteristicas": [
+        "Generador inverter portátil",
+        "Salida AC 220 V visible",
+        "Motor Redbo de 6.5 HP",
+        "Cilindrada visible: 208 cc",
+        "Estructura tubular de protección",
+        "Arranque manual retráctil"
+      ],
+      "imagenUrl": "/imagenes/productos/generador-inverter-redbo-rb-3000ia/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/generador-inverter-redbo-rb-3000ia/1.jpg",
+        "/imagenes/productos/generador-inverter-redbo-rb-3000ia/2.jpg",
+        "/imagenes/productos/generador-inverter-redbo-rb-3000ia/3.jpg",
+        "/imagenes/productos/generador-inverter-redbo-rb-3000ia/4.jpg",
+        "/imagenes/productos/generador-inverter-redbo-rb-3000ia/5.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "08_Generador_Inverter_Redbo_RB-3000IA"
+    },
+    {
+      "sku": "ABG031-1",
+      "nombre": "Pistola sopladora de aire INGCO ABG031-1 – 16 mm",
+      "marca": "INGCO",
+      "modelo": "ABG031-1",
+      "categoria": "herramientas",
+      "descripcion": "Pistola sopladora neumática INGCO para dirigir aire comprimido en tareas de limpieza y mantenimiento. Cuenta con cuerpo tipo pistola, gatillo y boquilla metálica.\n\nIdeal para: Limpieza de piezas, talleres, mantenimiento y soplado de polvo o residuos.",
+      "caracteristicas": [
+        "Boquilla indicada: 16 mm",
+        "Conexión visible: 1/4\"",
+        "Accionamiento por gatillo",
+        "Uso con aire comprimido"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-abg031-1-pistola-sopladora/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-abg031-1-pistola-sopladora/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "08_INGCO_ABG031_1_Pistola_Sopladora"
+    },
+    {
+      "sku": "AKB1001",
+      "nombre": "Juego de Puntas Abrasivas INGCO AKB1001 – 10 piezas",
+      "marca": "INGCO",
+      "modelo": "AKB1001",
+      "categoria": "repuestos",
+      "descripcion": "Set de 10 accesorios abrasivos INGCO para esmeril recto y mini esmeril, diseñado para trabajos de desbaste, rectificado, afinado y acabado en distintas superficies. Incluye puntas de diferentes formas y tamaños para adaptarse a diversos trabajos de precisión.\n\nIdeal para: Desbaste, rectificado, afinado y acabado en trabajos de taller, mantenimiento, reparación y manualidades.",
+      "caracteristicas": [
+        "Juego de 10 piezas",
+        "Compatible con esmeril recto y mini esmeril",
+        "Incluye puntas cónicas, redondas, cilíndricas, tipo T y tipo bala",
+        "Diferentes tamaños para trabajos de precisión",
+        "Accesorios montados sobre vástago metálico",
+        "Presentación en blíster"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-akb1001-puntas-abrasivas-10pcs/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-akb1001-puntas-abrasivas-10pcs/1.jpg",
+        "/imagenes/productos/ingco-akb1001-puntas-abrasivas-10pcs/2.jpg",
+        "/imagenes/productos/ingco-akb1001-puntas-abrasivas-10pcs/3.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "08_INGCO_AKB1001_Puntas_Abrasivas_10pcs"
+    },
+    {
+      "sku": "BON-P-GG-5.0KW",
+      "nombre": "Generador a Gasolina Bonhoeffer BON-P-GG-5.0KW – 9 HP",
+      "marca": "Bonhoeffer",
+      "modelo": "BON-P-GG-5.0KW",
+      "categoria": "generadores",
+      "descripcion": "Generador portátil Bonhoeffer a gasolina para respaldo eléctrico y trabajos de campo. Cuenta con estructura tubular de protección, motor de 9 HP, AVR, voltímetro y salidas de corriente integradas.\n\nIdeal para: Viviendas, talleres, negocios, trabajos de campo y respaldo de equipos compatibles.",
+      "caracteristicas": [
+        "Potencia indicada: 5.0 kW",
+        "Motor de 9 HP",
+        "Salidas AC 110 V y 220 V",
+        "Salida DC 12 V / 8.3 A",
+        "Sistema AVR de regulación automática de voltaje",
+        "Voltímetro incorporado",
+        "Arranque manual retráctil"
+      ],
+      "imagenUrl": "/imagenes/productos/generador-bonhoeffer-bon-p-gg-5-0kw-9hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/generador-bonhoeffer-bon-p-gg-5-0kw-9hp/1.jpg",
+        "/imagenes/productos/generador-bonhoeffer-bon-p-gg-5-0kw-9hp/2.jpg",
+        "/imagenes/productos/generador-bonhoeffer-bon-p-gg-5-0kw-9hp/3.jpg",
+        "/imagenes/productos/generador-bonhoeffer-bon-p-gg-5-0kw-9hp/4.jpg",
+        "/imagenes/productos/generador-bonhoeffer-bon-p-gg-5-0kw-9hp/5.jpg",
+        "/imagenes/productos/generador-bonhoeffer-bon-p-gg-5-0kw-9hp/6.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "09_Generador_Bonhoeffer_BON-P-GG-5.0KW_9HP"
+    },
+    {
+      "sku": "INGCO-CANDADO-LATON-20MM",
+      "nombre": "Candado de Latón INGCO Industrial 20 mm con 3 Llaves",
+      "marca": "INGCO",
+      "modelo": null,
+      "categoria": "herramientas",
+      "descripcion": "Candado compacto INGCO de línea Industrial, fabricado en latón y diseñado para brindar seguridad en aplicaciones de uso general. Incluye tres llaves de latón y cuenta con un sistema de cierre seguro, ideal para proteger cajas, casilleros, armarios y otros espacios pequeños.\n\nIdeal para: Cajas de herramientas, casilleros, armarios, cajones, maletas y aplicaciones generales de seguridad en hogar, taller o negocio.",
+      "caracteristicas": [
+        "Tamaño: 20 mm",
+        "Material del cuerpo: latón",
+        "Peso: 40 g",
+        "Incluye 3 llaves de latón",
+        "Sistema “Double Safer” indicado en el empaque",
+        "Presentación en blíster",
+        "Línea Industrial INGCO"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-candado-laton-20mm/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-candado-laton-20mm/1.jpg",
+        "/imagenes/productos/ingco-candado-laton-20mm/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "09_INGCO_Candado_Laton_20mm"
+    },
+    {
+      "sku": "TH118366",
+      "nombre": "Rotomartillo TOTAL TH118366 – 1800 W",
+      "marca": "TOTAL",
+      "modelo": "TH118366",
+      "categoria": "herramientas",
+      "descripcion": "Rotomartillo eléctrico TOTAL de línea Industrial, diseñado para trabajos de perforación y demolición. Cuenta con empuñadura principal y auxiliar, cuerpo robusto y alimentación por cable.\n\nIdeal para: Construcción, perforación en materiales compatibles, mantenimiento y trabajos de obra.",
+      "caracteristicas": [
+        "Potencia visible: 1800 W",
+        "Alimentación visible: 220–240 V",
+        "Frecuencia: 50/60 Hz",
+        "Empuñadura auxiliar",
+        "Diseño industrial con cable"
+      ],
+      "imagenUrl": "/imagenes/productos/total-th118366-rotomartillo/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/total-th118366-rotomartillo/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "09_TOTAL_TH118366_Rotomartillo"
+    },
+    {
+      "sku": "RB980",
+      "nombre": "Generador a Gasolina Redbo RB980 – 800 W",
+      "marca": "Redbo",
+      "modelo": "RB980",
+      "categoria": "generadores",
+      "descripcion": "Generador portátil Redbo RB980 a gasolina, compacto y práctico para respaldo básico de energía. Cuenta con voltímetro analógico, salida AC, salida DC y controles de protección integrados.\n\nIdeal para: Iluminación, pequeños equipos y electrodomésticos de bajo consumo compatibles.",
+      "caracteristicas": [
+        "Potencia máxima indicada: 800 W",
+        "Tensión nominal indicada: 230 V",
+        "Frecuencia: 50 Hz",
+        "Salida DC: 12 V / 8 A",
+        "Voltímetro analógico",
+        "Mezcla gasolina/aceite indicada: 50:1",
+        "Asa superior para transporte"
+      ],
+      "imagenUrl": "/imagenes/productos/generador-redbo-rb980-800w/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/generador-redbo-rb980-800w/1.jpg",
+        "/imagenes/productos/generador-redbo-rb980-800w/2.jpg",
+        "/imagenes/productos/generador-redbo-rb980-800w/3.jpg",
+        "/imagenes/productos/generador-redbo-rb980-800w/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "10_Generador_Redbo_RB980_800W"
+    },
+    {
+      "sku": "TOTAL-SIERRA-CIRCULAR-IN",
+      "nombre": "Sierra circular eléctrica TOTAL Industrial",
+      "marca": "TOTAL",
+      "modelo": null,
+      "categoria": "herramientas",
+      "descripcion": "Sierra circular eléctrica TOTAL de línea Industrial, diseñada para realizar cortes rectos con disco en materiales compatibles. Cuenta con protector de disco, base metálica, empuñadura y sistema de ajuste visible.\n\nIdeal para: Carpintería, construcción, corte de madera y trabajos de taller con disco compatible.",
+      "caracteristicas": [
+        "Alimentación por cable",
+        "Protector de disco",
+        "Base metálica",
+        "Empuñadura ergonómica",
+        "Ajustes mecánicos visibles"
+      ],
+      "imagenUrl": "/imagenes/productos/total-sierra-circular-industrial/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/total-sierra-circular-industrial/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "10_TOTAL_Sierra_Circular_Industrial"
+    },
+    {
+      "sku": "THT250FL1206",
+      "nombre": "Juego de Destornillador de Eje Flexible TOTAL THT250FL1206 – 12 piezas",
+      "marca": "TOTAL",
+      "modelo": "THT250FL1206",
+      "categoria": "herramientas",
+      "descripcion": "Juego de destornillador TOTAL con eje flexible y puntas intercambiables, diseñado para facilitar trabajos de ajuste y desmontaje en espacios de difícil acceso. Incluye diferentes tipos de puntas planas, Phillips y Torx, además de adaptador, en una presentación compacta tipo blíster.\n\nIdeal para: Mecánica, mantenimiento, armado y desmontaje, reparación de equipos, trabajos domésticos y ajuste de tornillos en espacios reducidos.",
+      "caracteristicas": [
+        "Juego de 12 piezas",
+        "Eje flexible para trabajar en zonas de acceso complicado",
+        "Puntas intercambiables",
+        "Puntas fabricadas en acero Cr-V",
+        "Incluye puntas planas, Phillips y Torx",
+        "Mango ergonómico para mejor agarre"
+      ],
+      "imagenUrl": "/imagenes/productos/total-tht250fl1206-destornillador-eje-flexible-12pcs/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/total-tht250fl1206-destornillador-eje-flexible-12pcs/1.jpg",
+        "/imagenes/productos/total-tht250fl1206-destornillador-eje-flexible-12pcs/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "10_TOTAL_THT250FL1206_Destornillador_Eje_Flexible_12pcs"
+    },
+    {
+      "sku": "HCP08208",
+      "nombre": "Alicate combinado INGCO HCP08208 – 200 mm (8\")",
+      "marca": "INGCO",
+      "modelo": "HCP08208",
+      "categoria": "herramientas",
+      "descripcion": "Alicate combinado INGCO de 200 mm para sujeción, corte y manipulación de alambres o cables. Incorpora mordazas estriadas y mangos ergonómicos antideslizantes.\n\nIdeal para: Electricidad, mantenimiento, reparaciones, taller y uso general.",
+      "caracteristicas": [
+        "Longitud: 200 mm (8\")",
+        "Mordazas estriadas",
+        "Área de corte para alambre/cable",
+        "Mangos ergonómicos antideslizantes"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-hcp08208-alicate-combinado-200mm/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-hcp08208-alicate-combinado-200mm/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "11_INGCO_HCP08208_Alicate_Combinado_200mm"
+    },
+    {
+      "sku": "WCBH1401",
+      "nombre": "Cepillo Circular de Cerdas Duras INGCO WCBH1401 – 4\" (100 mm)",
+      "marca": "INGCO",
+      "modelo": "WCBH1401",
+      "categoria": "repuestos",
+      "descripcion": "Cepillo circular de cerdas duras INGCO, diseñado para trabajos de limpieza y remoción de residuos sobre superficies compatibles. Su formato circular permite realizar tareas de mantenimiento, limpieza de metal y eliminación de suciedad adherida con una herramienta eléctrica compatible.\n\nIdeal para: Limpieza de superficies metálicas, remoción de suciedad, residuos, pintura superficial y trabajos generales de mantenimiento.",
+      "caracteristicas": [
+        "Diámetro: 4\" (100 mm)",
+        "Tipo: cepillo circular de cerdas duras",
+        "Línea Industrial INGCO",
+        "Diseño para trabajos de limpieza y mantenimiento",
+        "Estructura circular para uso con herramienta compatible",
+        "Presentación en blíster"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-wcbh1401-cepillo-circular-100mm/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-wcbh1401-cepillo-circular-100mm/1.jpg",
+        "/imagenes/productos/ingco-wcbh1401-cepillo-circular-100mm/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "11_INGCO_WCBH1401_Cepillo_Circular_100mm"
+    },
+    {
+      "sku": "RB-999EQ",
+      "nombre": "Motor Gasolinero Redbo RB-999EQ – 999 cc",
+      "marca": "Redbo",
+      "modelo": "RB-999EQ",
+      "categoria": "motores",
+      "descripcion": "Motor gasolinero Redbo RB-999EQ diseñado para trabajos exigentes y uso en maquinaria o equipos compatibles. Cuenta con sistema OHV, arranque eléctrico mediante botón Start/Stop y construcción robusta.\n\nIdeal para: Aplicaciones industriales, agrícolas y maquinaria compatible que requiera alta fuerza motriz.",
+      "caracteristicas": [
+        "Cilindrada indicada: 999 cc",
+        "Motor a gasolina",
+        "Sistema OHV",
+        "Arranque eléctrico Start/Stop",
+        "Construcción robusta",
+        "Etiqueta visible de garantía de 12 meses"
+      ],
+      "imagenUrl": "/imagenes/productos/motor-gasolinero-redbo-rb-999eq-999cc/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/motor-gasolinero-redbo-rb-999eq-999cc/1.jpg",
+        "/imagenes/productos/motor-gasolinero-redbo-rb-999eq-999cc/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "11_Motor_Gasolinero_Redbo_RB-999EQ_999cc"
+    },
+    {
+      "sku": "HKSPA1088",
+      "nombre": "Juego de llaves combinadas INGCO HKSPA1088 – 6 a 19 mm",
+      "marca": "INGCO",
+      "modelo": "HKSPA1088",
+      "categoria": "herramientas",
+      "descripcion": "Juego de llaves combinadas INGCO presentado en soporte organizador. Cada llave integra boca fija y extremo de estrella para trabajos de ajuste y desmontaje.\n\nIdeal para: Mecánica, mantenimiento, montaje, reparaciones y taller.",
+      "caracteristicas": [
+        "Juego de llaves combinadas",
+        "Rango indicado: 6 a 19 mm",
+        "Boca fija y estrella",
+        "Soporte organizador"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-hkspa1088-juego-llaves-combinadas/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-hkspa1088-juego-llaves-combinadas/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "12_INGCO_HKSPA1088_Juego_Llaves_Combinadas"
+    },
+    {
+      "sku": "190FE",
+      "nombre": "Motor a Gasolina Redbo 190FE – 16 HP",
+      "marca": "Redbo",
+      "modelo": "190FE",
+      "categoria": "motores",
+      "descripcion": "Motor gasolinero Redbo 190FE de alta potencia, diseñado para trabajos exigentes y para ser instalado en maquinaria o equipos compatibles. Cuenta con construcción robusta y arranque manual retráctil.\n\nIdeal para: Motobombas, generadores, equipos agrícolas y maquinaria compatible.",
+      "caracteristicas": [
+        "Potencia indicada: 16 HP",
+        "Motor a gasolina",
+        "Arranque manual por cuerda retráctil",
+        "Tanque de combustible superior",
+        "Filtro de aire de gran tamaño",
+        "Sistema de enfriamiento por aire",
+        "Eje lateral para acoplamiento"
+      ],
+      "imagenUrl": "/imagenes/productos/motor-gasolina-redbo-190fe-16hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/motor-gasolina-redbo-190fe-16hp/1.jpg",
+        "/imagenes/productos/motor-gasolina-redbo-190fe-16hp/2.jpg",
+        "/imagenes/productos/motor-gasolina-redbo-190fe-16hp/3.jpg",
+        "/imagenes/productos/motor-gasolina-redbo-190fe-16hp/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "12_Motor_Gasolina_Redbo_190FE_16HP"
+    },
+    {
+      "sku": "TSP301",
+      "nombre": "Lentes de Seguridad TOTAL TSP301 – 4 Posiciones Ajustables",
+      "marca": "TOTAL",
+      "modelo": "TSP301",
+      "categoria": "herramientas",
+      "descripcion": "Lentes de seguridad TOTAL diseñados para proteger los ojos durante trabajos de construcción, taller, mantenimiento y otras labores. Cuentan con diseño envolvente, patillas ajustables y están pensados para uso tanto en interiores como en exteriores.\n\nIdeal para: Construcción, carpintería, mecánica, talleres, mantenimiento, industria y trabajos generales donde se requiera protección ocular.",
+      "caracteristicas": [
+        "4 posiciones ajustables",
+        "Diseño envolvente para mayor cobertura",
+        "Patillas de longitud ajustable",
+        "Lentes transparentes para uso interior y exterior",
+        "Diseño liviano y cómodo",
+        "Presentación en blíster",
+        "Marcado CE y PC visible en el empaque"
+      ],
+      "imagenUrl": "/imagenes/productos/total-tsp301-lentes-seguridad/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/total-tsp301-lentes-seguridad/1.jpg",
+        "/imagenes/productos/total-tsp301-lentes-seguridad/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "12_TOTAL_TSP301_Lentes_Seguridad"
+    },
+    {
+      "sku": "HLNP08168",
+      "nombre": "Alicate de punta larga INGCO HLNP08168 – 160 mm (6\")",
+      "marca": "INGCO",
+      "modelo": "HLNP08168",
+      "categoria": "herramientas",
+      "descripcion": "Alicate INGCO de punta larga y recta para trabajos de precisión, sujeción y manipulación en espacios reducidos. Cuenta con mangos ergonómicos antideslizantes.\n\nIdeal para: Electricidad, electrónica, mantenimiento, reparaciones y trabajos de precisión.",
+      "caracteristicas": [
+        "Longitud: 160 mm (6\")",
+        "Punta larga recta",
+        "Mangos ergonómicos antideslizantes",
+        "Diseño para trabajos de precisión"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-hlnp08168-alicate-punta-larga/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-hlnp08168-alicate-punta-larga/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "13_INGCO_HLNP08168_Alicate_Punta_Larga"
+    },
+    {
+      "sku": "BON-P-DE-20HP",
+      "nombre": "Motor Diésel Bonhoeffer BON-P-DE-20HP – 20 HP",
+      "marca": "Bonhoeffer",
+      "modelo": "BON-P-DE-20HP",
+      "categoria": "motores",
+      "descripcion": "Motor diésel Bonhoeffer de 20 HP diseñado para trabajos exigentes y aplicaciones que requieren alta fuerza motriz. Cuenta con construcción robusta, enfriamiento por aire y componentes preparados para acoplamiento a maquinaria compatible.\n\nIdeal para: Motobombas, generadores, equipos agrícolas, construcción y maquinaria compatible.",
+      "caracteristicas": [
+        "Potencia indicada: 20 HP",
+        "Motor diésel",
+        "Sistema de enfriamiento por aire forzado",
+        "Arranque eléctrico visible",
+        "Tanque de combustible integrado",
+        "Filtro de aire de gran capacidad",
+        "Silenciador con protector térmico",
+        "Eje de salida para acoplamiento"
+      ],
+      "imagenUrl": "/imagenes/productos/motor-diesel-bonhoeffer-bon-p-de-20hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/motor-diesel-bonhoeffer-bon-p-de-20hp/1.jpg",
+        "/imagenes/productos/motor-diesel-bonhoeffer-bon-p-de-20hp/2.jpg",
+        "/imagenes/productos/motor-diesel-bonhoeffer-bon-p-de-20hp/3.jpg",
+        "/imagenes/productos/motor-diesel-bonhoeffer-bon-p-de-20hp/4.jpg",
+        "/imagenes/productos/motor-diesel-bonhoeffer-bon-p-de-20hp/5.jpg",
+        "/imagenes/productos/motor-diesel-bonhoeffer-bon-p-de-20hp/6.jpg",
+        "/imagenes/productos/motor-diesel-bonhoeffer-bon-p-de-20hp/7.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "13_Motor_Diesel_Bonhoeffer_BON-P-DE-20HP"
+    },
+    {
+      "sku": "19285",
+      "nombre": "Sujetador con Matraca TRUPER SU-1000C – 5 m",
+      "marca": "TRUPER",
+      "modelo": "SU-1000C",
+      "categoria": "herramientas",
+      "descripcion": "Sujetador de carga con matraca TRUPER, diseñado para asegurar objetos durante el transporte de manera firme y confiable. Cuenta con cinta de poliéster, ganchos dobles tipo J y mecanismo de liberación rápida.\n\nIdeal para: Autos, motocicletas, camionetas, remolques y aseguramiento general de cargas durante transporte o almacenamiento.",
+      "caracteristicas": [
+        "Límite de carga de trabajo: 333 kg (730 lb)",
+        "Resistencia a la ruptura: 1,000 kg (2,200 lb)",
+        "Largo de cinta: 5 m (16.5 ft)",
+        "Ancho de cinta: 1 1/4\" (32 mm)",
+        "Cinta de poliéster",
+        "Gancho doble tipo J",
+        "Matraca con mecanismo de liberación rápida"
+      ],
+      "imagenUrl": "/imagenes/productos/truper-su-1000c-sujetador-matraca-5m/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/truper-su-1000c-sujetador-matraca-5m/1.jpg",
+        "/imagenes/productos/truper-su-1000c-sujetador-matraca-5m/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "13_TRUPER_SU-1000C_Sujetador_Matraca_5m"
+    },
+    {
+      "sku": "ACEITE-2T-SINTETICO-BONH",
+      "nombre": "Aceite Bonhoeffer 2T 100% Sintético – 100 ml",
+      "marca": "Bonhoeffer",
+      "modelo": "2T 100% Sintético",
+      "categoria": "repuestos",
+      "descripcion": "Aceite sintético Bonhoeffer para motores de 2 tiempos, formulado para lubricación y protección contra el desgaste. Presentación compacta de 100 ml para equipos compatibles de 2 tiempos.\n\nIdeal para: Motores de 2 tiempos compatibles, como motoguadañas, motosierras y equipos similares según especificación del fabricante.",
+      "caracteristicas": [
+        "Aceite para motor de 2 tiempos",
+        "100% sintético",
+        "Clasificación visible: JASO FD",
+        "Contenido: 100 ml",
+        "Etiqueta indica máxima protección y menor desgaste"
+      ],
+      "imagenUrl": "/imagenes/productos/aceite-2t-sintetico-bonhoeffer-100ml/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/aceite-2t-sintetico-bonhoeffer-100ml/1.jpg",
+        "/imagenes/productos/aceite-2t-sintetico-bonhoeffer-100ml/2.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "14_Aceite_2T_Sintetico_Bonhoeffer_100ML"
+    },
+    {
+      "sku": "BON-P-DWP2.0-9.0HP",
+      "nombre": "Bomba de Agua Diésel Bonhoeffer BON-P-DWP2.0-9.0HP – 9 HP",
+      "marca": "Bonhoeffer",
+      "modelo": "BON-P-DWP2.0-9.0HP",
+      "categoria": "bombas",
+      "descripcion": "Bomba de agua diésel Bonhoeffer diseñada para trabajos de bombeo y traslado de agua en aplicaciones agrícolas, construcción, mantenimiento y uso general. Cuenta con motor de 9 HP, estructura tubular metálica de protección y bomba centrífuga integrada.\n\nIdeal para: Riego agrícola, drenaje, traslado de agua, llenado o vaciado de depósitos, construcción, mantenimiento y trabajos en zonas donde no se dispone de energía eléctrica.",
+      "caracteristicas": [
+        "Motor diésel de 9.0 HP",
+        "Bomba de agua centrífuga integrada",
+        "Conexiones de succión y descarga de 2\"",
+        "Estructura tubular metálica de protección",
+        "Arranque manual visible",
+        "Tanque de combustible incorporado",
+        "Base con soportes antivibración"
+      ],
+      "imagenUrl": "/imagenes/productos/bonhoeffer-bon-p-dwp2-0-9-0hp-bomba-diesel/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/bonhoeffer-bon-p-dwp2-0-9-0hp-bomba-diesel/1.jpg",
+        "/imagenes/productos/bonhoeffer-bon-p-dwp2-0-9-0hp-bomba-diesel/2.jpg",
+        "/imagenes/productos/bonhoeffer-bon-p-dwp2-0-9-0hp-bomba-diesel/3.jpg",
+        "/imagenes/productos/bonhoeffer-bon-p-dwp2-0-9-0hp-bomba-diesel/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "14_Bonhoeffer_BON-P-DWP2.0-9.0HP_Bomba_Diesel"
+    },
+    {
+      "sku": "HCLR0130-2",
+      "nombre": "Carrete de línea de tiza INGCO HCLR0130 – 30 m",
+      "marca": "INGCO",
+      "modelo": "HCLR0130",
+      "categoria": "herramientas",
+      "descripcion": "Kit INGCO para trazado de líneas rectas mediante cuerda entizada. El empaque incluye carrete de 30 m, botella de tiza y nivel de burbuja.\n\nIdeal para: Construcción, albañilería, carpintería, instalación y marcado de líneas guía.",
+      "caracteristicas": [
+        "Longitud de línea: 30 m",
+        "Incluye 1 botella de tiza",
+        "Peso neto de tiza indicado: 4 oz / 113 g",
+        "Incluye nivel de burbuja"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-hclr0130-carrete-linea-tiza-30m/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-hclr0130-carrete-linea-tiza-30m/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "14_INGCO_HCLR0130_Carrete_Linea_Tiza_30m"
+    },
+    {
+      "sku": "BON-P-WP3.0-420HL",
+      "nombre": "Motobomba de Agua Bonhoeffer BON-P-WP3.0-420HL – 14 HP",
+      "marca": "Bonhoeffer",
+      "modelo": "BON-P-WP3.0-420HL",
+      "categoria": "bombas",
+      "descripcion": "Motobomba de agua Bonhoeffer diseñada para trabajos de bombeo y traslado de agua en aplicaciones agrícolas, construcción y mantenimiento. Cuenta con motor de 14 HP, cuerpo de bomba metálico y estructura tubular de protección.\n\nIdeal para: Riego agrícola, traslado de agua, drenaje, llenado y vaciado de depósitos, construcción, mantenimiento y trabajos de bombeo en campo.",
+      "caracteristicas": [
+        "Potencia indicada en el equipo: 14 HP",
+        "Motor de combustión con arranque manual retráctil",
+        "Bomba centrífuga integrada",
+        "Cuerpo de bomba metálico",
+        "Tanque de combustible incorporado",
+        "Filtro de aire de gran tamaño",
+        "Estructura tubular metálica protectora"
+      ],
+      "imagenUrl": "/imagenes/productos/bonhoeffer-bon-p-wp3-0-420hl-motobomba-14hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/bonhoeffer-bon-p-wp3-0-420hl-motobomba-14hp/1.jpg",
+        "/imagenes/productos/bonhoeffer-bon-p-wp3-0-420hl-motobomba-14hp/2.jpg",
+        "/imagenes/productos/bonhoeffer-bon-p-wp3-0-420hl-motobomba-14hp/3.jpg",
+        "/imagenes/productos/bonhoeffer-bon-p-wp3-0-420hl-motobomba-14hp/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "15_Bonhoeffer_BON-P-WP3.0-420HL_Motobomba_14HP"
+    },
+    {
+      "sku": "DIPL0701",
+      "nombre": "Candado de hierro INGCO DIPL0701 – 75 mm",
+      "marca": "INGCO",
+      "modelo": "DIPL0701",
+      "categoria": "herramientas",
+      "descripcion": "Candado INGCO de 75 mm con cuerpo de hierro y arco metálico, diseñado para cierre y seguridad de puertas, portones, cajas y otros puntos compatibles.\n\nIdeal para: Puertas, portones, almacenes, cajas, herramientas y uso general de seguridad.",
+      "caracteristicas": [
+        "Tamaño indicado: 75 mm",
+        "Cuerpo de hierro",
+        "Cilindro de latón",
+        "Arco metálico",
+        "Incluye llaves"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-dipl0701-candado-75mm/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-dipl0701-candado-75mm/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "15_INGCO_DIPL0701_Candado_75mm"
+    },
+    {
+      "sku": "MOT-585",
+      "nombre": "Motosierra Husqvarna 585 – 86 cc",
+      "marca": "Husqvarna",
+      "modelo": "585",
+      "categoria": "motosierras",
+      "descripcion": "Motosierra Husqvarna 585 de 86 cc, orientada a trabajos forestales y cortes exigentes. Equipo de alta cilindrada pensado para uso profesional y labores que requieren potencia sostenida.\n\nIdeal para: Trabajos forestales, tala, trozado y cortes de madera de alta exigencia.",
+      "caracteristicas": [
+        "Cilindrada: 86 cc",
+        "Motosierra profesional de alta cilindrada",
+        "Diseñada para trabajos de corte exigentes"
+      ],
+      "imagenUrl": null,
+      "imagenes": [],
+      "destacado": false,
+      "carpeta": "15_Motosierra_Husqvarna_585_86cc"
+    },
+    {
+      "sku": "RB55IE",
+      "nombre": "Generador Inverter Redbo RB55iE – 5000 W",
+      "marca": "Redbo",
+      "modelo": "RB55iE",
+      "categoria": "generadores",
+      "descripcion": "Generador inverter Redbo RB55iE diseñado para suministrar energía eléctrica de manera portátil en trabajos, hogares, talleres y situaciones de respaldo. Cuenta con una potencia de 5000 W, salida de 220 V, diseño cerrado con ruedas y agarraderas integradas para facilitar su transporte.\n\nIdeal para: Hogar, talleres, trabajos de construcción, negocios, actividades en campo, emergencias y respaldo de equipos eléctricos dentro de la capacidad del generador.",
+      "caracteristicas": [
+        "Tipo: Generador inverter",
+        "Potencia: 5000 W",
+        "Voltaje: 220 V CA",
+        "Frecuencia: 60 Hz",
+        "Corriente nominal: 22.7 A",
+        "Factor de potencia: 1.0",
+        "Nivel de ruido indicado: 69 dB(A)",
+        "Tiempo de funcionamiento al 50 % de carga: aprox. 6 horas",
+        "Diseño cerrado y compacto",
+        "Ruedas incorporadas",
+        "Agarraderas superiores integradas"
+      ],
+      "imagenUrl": "/imagenes/productos/redbo-rb55ie-generador-inverter/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/redbo-rb55ie-generador-inverter/1.jpg",
+        "/imagenes/productos/redbo-rb55ie-generador-inverter/2.jpg",
+        "/imagenes/productos/redbo-rb55ie-generador-inverter/3.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "16_Redbo_RB55iE_Generador_Inverter"
+    },
+    {
+      "sku": "THT210606",
+      "nombre": "Alicate de punta larga TOTAL THT210606 – 160 mm (6\")",
+      "marca": "TOTAL",
+      "modelo": "THT210606",
+      "categoria": "herramientas",
+      "descripcion": "Alicate de punta larga TOTAL de 160 mm, diseñado para trabajos de precisión, sujeción, doblado y manipulación de alambres o cables en espacios reducidos.\n\nIdeal para: Electricidad, electrónica, mantenimiento, reparaciones, montaje y trabajos de precisión.",
+      "caracteristicas": [
+        "Tamaño: 160 mm (6\")",
+        "Tipo: alicate de punta larga",
+        "Material indicado: Cr-V",
+        "Diseño High Leverage",
+        "Mangos ergonómicos bicolor"
+      ],
+      "imagenUrl": "/imagenes/productos/total-tht210606-alicate-punta-larga/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/total-tht210606-alicate-punta-larga/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "16_TOTAL_THT210606_Alicate_Punta_Larga"
+    },
+    {
+      "sku": "REDBO-AC1100-1-9L-COMPRE",
+      "nombre": "Compresor de Aire Redbo AC 1100-1-9L – 9 L",
+      "marca": "Redbo",
+      "modelo": "AC 1100-1-9L",
+      "categoria": "bombas",
+      "descripcion": "Compresor de aire eléctrico Redbo de diseño compacto y portátil, equipado con tanque horizontal, sistema de doble cilindro, manómetro y conexiones para salida de aire. Su estructura con agarradera superior facilita el traslado y está pensado para trabajos generales que requieren suministro de aire comprimido.\n\nIdeal para: Inflado, soplado y limpieza con aire, mantenimiento, taller y trabajos generales compatibles con la capacidad del compresor.",
+      "caracteristicas": [
+        "Tanque de 9 L",
+        "Potencia indicada en la placa: 1100 W",
+        "Sistema de compresión de doble cilindro",
+        "Manómetro para control de presión",
+        "Regulador y conexión de salida de aire",
+        "Manguera metálica flexible de alta presión",
+        "Agarradera superior para transporte",
+        "Patas de apoyo para mayor estabilidad",
+        "Tanque metálico horizontal"
+      ],
+      "imagenUrl": "/imagenes/productos/redbo-ac1100-1-9l-compresor-aire/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/redbo-ac1100-1-9l-compresor-aire/1.jpg",
+        "/imagenes/productos/redbo-ac1100-1-9l-compresor-aire/2.jpg",
+        "/imagenes/productos/redbo-ac1100-1-9l-compresor-aire/3.jpg",
+        "/imagenes/productos/redbo-ac1100-1-9l-compresor-aire/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "17_Redbo_AC1100-1-9L_Compresor_Aire"
+    },
+    {
+      "sku": "TACSD30246",
+      "nombre": "Juego de puntas y dados TOTAL TACSD30246 – 24 piezas",
+      "marca": "TOTAL",
+      "modelo": "TACSD30246",
+      "categoria": "herramientas",
+      "descripcion": "Juego TOTAL de 24 piezas para atornillado, ajuste y mantenimiento. Incluye mango tipo carraca, dados, puntas intercambiables, adaptador y extensión.\n\nIdeal para: Mantenimiento, reparaciones, montaje, mecánica y uso general.",
+      "caracteristicas": [
+        "Juego de 24 piezas",
+        "Mango tipo carraca reversible",
+        "Puntas Torx, Phillips y Pozidriv",
+        "Dados hexagonales de varias medidas",
+        "Adaptador y extensión",
+        "Material indicado: Cr-V"
+      ],
+      "imagenUrl": "/imagenes/productos/total-tacsd30246-juego-24-piezas/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/total-tacsd30246-juego-24-piezas/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "17_TOTAL_TACSD30246_Juego_24_Piezas"
+    },
+    {
+      "sku": "ASG1061",
+      "nombre": "Pistola de pintar INGCO ASG1061 con depósito inferior de 1000 ml",
+      "marca": "INGCO",
+      "modelo": "ASG1061",
+      "categoria": "herramientas",
+      "descripcion": "Pistola de pintar neumática INGCO diseñada para aplicar pintura en trabajos de acabado y mantenimiento. Cuenta con depósito inferior metálico, gatillo y reguladores visibles.\n\nIdeal para: Pintura automotriz, carpintería, muebles, metal, talleres y mantenimiento.",
+      "caracteristicas": [
+        "Tipo: pistola de pintar neumática",
+        "Capacidad del depósito: 1000 ml",
+        "Depósito metálico inferior",
+        "Gatillo de accionamiento",
+        "Reguladores de control",
+        "Conexión para aire comprimido"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-asg1061-pistola-pintar-1000ml/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-asg1061-pistola-pintar-1000ml/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "18_INGCO_ASG1061_Pistola_Pintar_1000ml"
+    },
+    {
+      "sku": "2543156",
+      "nombre": "Wincha métrica de acero INGCO HSMT081025 – 10 m x 25 mm",
+      "marca": "INGCO",
+      "modelo": "HSMT081025",
+      "categoria": "herramientas",
+      "descripcion": "Wincha métrica INGCO de 10 metros para mediciones en construcción, carpintería, instalaciones y mantenimiento. Cuenta con cinta de acero de 25 mm y carcasa robusta.\n\nIdeal para: Construcción, carpintería, instalaciones, talleres y mediciones generales.",
+      "caracteristicas": [
+        "Longitud: 10 m",
+        "Ancho de cinta: 25 mm",
+        "Cinta de acero",
+        "Carcasa reforzada",
+        "Sistema retráctil"
+      ],
+      "imagenUrl": "/imagenes/productos/ingco-hsmt081025-wincha-10m/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/ingco-hsmt081025-wincha-10m/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "19_INGCO_HSMT081025_Wincha_10m"
+    },
+    {
+      "sku": "TAC618201",
+      "nombre": "Cuchillas para cepillo eléctrico TOTAL TAC618201 – 82 x 5.5 x 1.2 mm",
+      "marca": "TOTAL",
+      "modelo": "TAC618201",
+      "categoria": "repuestos",
+      "descripcion": "Juego de cuchillas de repuesto TOTAL para cepillo eléctrico, destinado a trabajos de cepillado y acabado en madera.\n\nIdeal para: Cepillos eléctricos compatibles, carpintería, ebanistería y trabajos de acabado en madera.",
+      "caracteristicas": [
+        "Medidas: 82 x 5.5 x 1.2 mm",
+        "Material indicado: HSS",
+        "Incluye 2 cuchillas",
+        "Línea Industrial"
+      ],
+      "imagenUrl": "/imagenes/productos/total-tac618201-cuchillas-cepillo/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/total-tac618201-cuchillas-cepillo/1.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "20_TOTAL_TAC618201_Cuchillas_Cepillo"
+    },
+    {
+      "sku": "REDBO-COMPRESOR-100L-3HP",
+      "nombre": "Compresor de aire Redbo 100 L – 3 HP",
+      "marca": "Redbo",
+      "modelo": null,
+      "categoria": "bombas",
+      "descripcion": "Compresor de aire Redbo con tanque horizontal de 100 litros y potencia visible de 3 HP. Incorpora ruedas y asa para facilitar su desplazamiento y está diseñado para suministrar aire comprimido en talleres y mantenimiento.\n\nIdeal para: Inflado, soplado, mantenimiento, pintura y herramientas neumáticas compatibles.",
+      "caracteristicas": [
+        "Tanque visible: 100 L",
+        "Potencia visible: 3 HP",
+        "Diseño con ruedas",
+        "Asa de transporte",
+        "Motor eléctrico y cabezal compresor"
+      ],
+      "imagenUrl": "/imagenes/productos/redbo-compresor-100l-3hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/redbo-compresor-100l-3hp/1.jpg",
+        "/imagenes/productos/redbo-compresor-100l-3hp/2.jpg",
+        "/imagenes/productos/redbo-compresor-100l-3hp/3.jpg",
+        "/imagenes/productos/redbo-compresor-100l-3hp/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "21_Redbo_Compresor_100L_3HP"
+    },
+    {
+      "sku": "AGROTECH-FUMIGADORA-BONH",
+      "nombre": "Equipo de fumigación Agrotech con motor Bonhoeffer 9.0 HP",
+      "marca": "Agrotech / Bonhoeffer",
+      "modelo": null,
+      "categoria": "bombas",
+      "descripcion": "Equipo agrícola de presión montado sobre bastidor metálico con ruedas, equipado con motor a gasolina Bonhoeffer y bomba Agrotech. La transmisión por correa y polea acciona la bomba para aplicaciones de fumigación y pulverización.\n\nIdeal para: Fumigación agrícola, aplicación de productos en cultivos y trabajos de campo.",
+      "caracteristicas": [
+        "Motor a gasolina Bonhoeffer",
+        "Potencia visible del motor: 9.0 HP",
+        "Bomba marca Agrotech",
+        "Transmisión por correa y polea",
+        "Bastidor metálico con ruedas",
+        "Regulación y salidas de presión visibles"
+      ],
+      "imagenUrl": "/imagenes/productos/agrotech-fumigadora-bonhoeffer-9hp/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/agrotech-fumigadora-bonhoeffer-9hp/1.jpg",
+        "/imagenes/productos/agrotech-fumigadora-bonhoeffer-9hp/2.jpg",
+        "/imagenes/productos/agrotech-fumigadora-bonhoeffer-9hp/3.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "22_Agrotech_Fumigadora_Bonhoeffer_9HP"
+    },
+    {
+      "sku": "FS-4050E",
+      "nombre": "Generador de gasolina Redbo FS-4050E – 3000 W",
+      "marca": "Redbo",
+      "modelo": "FS-4050E",
+      "categoria": "generadores",
+      "descripcion": "Generador de gasolina Redbo FS-4050E para suministro de energía eléctrica en viviendas, talleres, trabajos de campo y respaldo. Cuenta con AVR automático, voltímetro, salidas AC y salida DC.\n\nIdeal para: Respaldo de energía, viviendas, talleres, herramientas eléctricas e iluminación compatible.",
+      "caracteristicas": [
+        "Potencia nominal visible: 3000 W",
+        "Potencia máxima visible: 3300 W",
+        "Voltaje nominal: 220 V",
+        "Frecuencia: 60 Hz",
+        "Salida DC: 12 V / 8.3 A",
+        "2 tomas AC 220 V",
+        "AVR automático",
+        "Voltímetro",
+        "Tanque indicado: 15 L",
+        "Estructura con ruedas"
+      ],
+      "imagenUrl": "/imagenes/productos/redbo-fs4050e-generador/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/redbo-fs4050e-generador/1.jpg",
+        "/imagenes/productos/redbo-fs4050e-generador/2.jpg",
+        "/imagenes/productos/redbo-fs4050e-generador/3.jpg",
+        "/imagenes/productos/redbo-fs4050e-generador/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "23_Redbo_FS4050E_Generador"
+    },
+    {
+      "sku": "MIG-135",
+      "nombre": "Soldadora Inverter Redbo MIG-135",
+      "marca": "Redbo",
+      "modelo": "MIG-135",
+      "categoria": "soldadoras",
+      "descripcion": "Soldadora inverter Redbo MIG-135 de diseño compacto y portátil, indicada para trabajos de soldadura y mantenimiento. Cuenta con pantalla digital, perilla de regulación, conexiones frontales y ventilación posterior.\n\nIdeal para: Talleres, mantenimiento, herrería, reparaciones y trabajos generales de soldadura.",
+      "caracteristicas": [
+        "Alimentación visible: AC 220 V",
+        "Pantalla digital",
+        "Perilla de regulación frontal",
+        "Conectores frontales",
+        "Interruptor de encendido/apagado",
+        "Ventilador posterior",
+        "Asa superior para transporte"
+      ],
+      "imagenUrl": "/imagenes/productos/redbo-mig135-soldadora-inverter/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/redbo-mig135-soldadora-inverter/1.jpg",
+        "/imagenes/productos/redbo-mig135-soldadora-inverter/2.jpg",
+        "/imagenes/productos/redbo-mig135-soldadora-inverter/3.jpg",
+        "/imagenes/productos/redbo-mig135-soldadora-inverter/4.jpg"
+      ],
+      "destacado": true,
+      "carpeta": "24_Redbo_MIG135_Soldadora_Inverter"
+    },
+    {
+      "sku": "MMA-200SE",
+      "nombre": "Soldadora Inverter Redbo MMA-200SE",
+      "marca": "Redbo",
+      "modelo": "MMA-200SE",
+      "categoria": "soldadoras",
+      "descripcion": "Soldadora inverter Redbo MMA-200SE diseñada para trabajos de soldadura con electrodo y función Lift TIG. Cuenta con pantalla digital, perilla de regulación y diseño compacto con asa superior.\n\nIdeal para: Talleres, herrería, mantenimiento, reparaciones metálicas y estructuras.",
+      "caracteristicas": [
+        "Tecnología inverter",
+        "Procesos visibles: MMA y Lift TIG",
+        "Alimentación AC 220 V",
+        "Pantalla digital",
+        "Perilla de regulación",
+        "Dos conectores frontales",
+        "Ventilación posterior",
+        "Asa integrada"
+      ],
+      "imagenUrl": "/imagenes/productos/redbo-mma200se-soldadora-inverter/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/redbo-mma200se-soldadora-inverter/1.jpg",
+        "/imagenes/productos/redbo-mma200se-soldadora-inverter/2.jpg",
+        "/imagenes/productos/redbo-mma200se-soldadora-inverter/3.jpg",
+        "/imagenes/productos/redbo-mma200se-soldadora-inverter/4.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "25_Redbo_MMA200SE_Soldadora_Inverter"
+    },
+    {
+      "sku": "REDBO-PRO-MMA200-SOLDADO",
+      "nombre": "Soldadora Inverter Redbo PRO MMA-200",
+      "marca": "Redbo",
+      "modelo": "PRO MMA-200",
+      "categoria": "soldadoras",
+      "descripcion": "Soldadora inverter Redbo PRO MMA-200 de diseño compacto y transportable para soldadura con electrodo. El equipo muestra tecnología IGBT y funciones de asistencia impresas en la carcasa.\n\nIdeal para: Talleres, herrería, mantenimiento, reparaciones, estructuras y trabajos generales de soldadura.",
+      "caracteristicas": [
+        "Tecnología IGBT",
+        "Alimentación visible: AC 220 V",
+        "Frecuencia indicada: 50/60 Hz",
+        "Funciones impresas: Hot Start, Anti Stick y Arc Force",
+        "Panel frontal con pantalla y perilla de regulación",
+        "Conectores de polaridad + / –",
+        "Ventilador posterior",
+        "Asa superior de transporte"
+      ],
+      "imagenUrl": "/imagenes/productos/redbo-pro-mma200-soldadora-igbt/1.jpg",
+      "imagenes": [
+        "/imagenes/productos/redbo-pro-mma200-soldadora-igbt/1.jpg",
+        "/imagenes/productos/redbo-pro-mma200-soldadora-igbt/2.jpg",
+        "/imagenes/productos/redbo-pro-mma200-soldadora-igbt/3.jpg",
+        "/imagenes/productos/redbo-pro-mma200-soldadora-igbt/4.jpg",
+        "/imagenes/productos/redbo-pro-mma200-soldadora-igbt/5.jpg"
+      ],
+      "destacado": false,
+      "carpeta": "26_Redbo_PRO_MMA200_Soldadora_IGBT"
+    }
+  ]
+}

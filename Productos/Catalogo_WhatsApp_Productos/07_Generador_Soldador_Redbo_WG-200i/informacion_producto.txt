@@ -1,0 +1,26 @@
+NOMBRE DEL PRODUCTO:
+Generador Soldador Portátil Redbo WG-200i
+
+DESCRIPCIÓN:
+Equipo portátil Redbo WG-200i diseñado para trabajos de soldadura y salida auxiliar de energía. Cuenta con estructura tubular, ajuste de corriente, interruptor de encendido y conexiones de soldadura identificadas.
+
+MARCA:
+Redbo
+
+MODELO:
+WG-200i
+
+CARACTERÍSTICAS:
+• Soldador DC portátil.
+• Voltaje en vacío: 60–70 V.
+• Voltaje nominal de soldadura: 22–28 V.
+• Rango de corriente continua: 160 A.
+• Salida auxiliar: 220 V.
+• Potencia auxiliar indicada: 1 kW (DC).
+• Ajuste de corriente mediante perilla.
+
+IDEAL PARA:
+Soldadura, mantenimiento, talleres y trabajos móviles de campo.
+
+CÓDIGO:
+WG-200i

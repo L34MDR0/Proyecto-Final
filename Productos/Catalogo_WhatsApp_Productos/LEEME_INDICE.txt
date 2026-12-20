@@ -1,0 +1,38 @@
+CATÁLOGO WHATSAPP BUSINESS - PRODUCTOS ORGANIZADOS
+
+Contenido:
+- 26 productos organizados en carpetas independientes.
+- Cada carpeta contiene las fotografías originales disponibles.
+- Cuando había una edición de catálogo claramente identificable en la sesión, se incluyó en 'imagenes_editadas'.
+- Cada producto incluye 'informacion.txt' con nombre, descripción, marca, modelo, características, uso ideal y código.
+- Se eliminaron duplicados exactos de fotografías dentro de un mismo producto.
+
+Total de archivos de imagen incluidos: 105
+
+PRODUCTOS:
+01. 01_LUTIAN_LT5000i_Generador_Inverter
+02. 02_Redbo_RX20_Motobomba_3x3
+03. 03_Redbo_RB740EQ_Motor_26HP
+04. 04_Redbo_190F_Motor_16HP
+05. 05_Bonhoeffer_Motor_16HP
+06. 06_EDON_CA15SC_1_10L_Compresor
+07. 07_TRUPER_Caiman_T_400A
+08. 08_INGCO_ABG031_1_Pistola_Sopladora
+09. 09_TOTAL_TH118366_Rotomartillo
+10. 10_TOTAL_Sierra_Circular_Industrial
+11. 11_INGCO_HCP08208_Alicate_Combinado_200mm
+12. 12_INGCO_HKSPA1088_Juego_Llaves_Combinadas
+13. 13_INGCO_HLNP08168_Alicate_Punta_Larga
+14. 14_INGCO_HCLR0130_Carrete_Linea_Tiza_30m
+15. 15_INGCO_DIPL0701_Candado_75mm
+16. 16_TOTAL_THT210606_Alicate_Punta_Larga
+17. 17_TOTAL_TACSD30246_Juego_24_Piezas
+18. 18_INGCO_ASG1061_Pistola_Pintar_1000ml
+19. 19_INGCO_HSMT081025_Wincha_10m
+20. 20_TOTAL_TAC618201_Cuchillas_Cepillo
+21. 21_Redbo_Compresor_100L_3HP
+22. 22_Agrotech_Fumigadora_Bonhoeffer_9HP
+23. 23_Redbo_FS4050E_Generador
+24. 24_Redbo_MIG135_Soldadora_Inverter
+25. 25_Redbo_MMA200SE_Soldadora_Inverter
+26. 26_Redbo_PRO_MMA200_Soldadora_IGBT
