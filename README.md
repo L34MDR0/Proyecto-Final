@@ -8,6 +8,17 @@ Tiene dos partes que usan la misma base de datos:
 - **Sitio público:** catálogo con buscador, filtro por categoría, detalle con galería de fotos y consulta por WhatsApp.
 - **Panel de administración:** dashboard, productos, inventario, ventas, clientes y reportes.
 
+## Sistema en línea
+
+| Parte | Dirección |
+|---|---|
+| Sitio web y panel (Vercel) | https://motorcentro-pichari.vercel.app |
+| Panel de administración | https://motorcentro-pichari.vercel.app/admin |
+| Backend / API (Render) | https://motorcentro-api.onrender.com |
+
+El backend usa el plan gratuito de Render: si estuvo sin uso, la primera carga puede tardar cerca de un minuto.
+Cada `git push` a `main` vuelve a publicar el frontend en Vercel. El backend se actualiza en Render con **Manual Deploy → Deploy latest commit** (se conectó por la URL pública del repositorio).
+
 ## Tecnologías
 
 | Capa | Tecnología | Carpeta |
