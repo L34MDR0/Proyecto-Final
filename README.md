@@ -81,6 +81,7 @@ El archivo `.env` no se sube al repositorio (está en `.gitignore`); `.env.examp
 | `npm run db:migrate` | Crea o aplica migraciones de Prisma |
 | `npm run db:seed` | Carga usuarios, categorías y catálogo |
 | `npm run db:studio` | Abre Prisma Studio para ver las tablas |
+| `npm test` | Ejecuta las 27 pruebas automáticas de la API (en la base `motorcentro_test`) |
 
 ## Estructura
 
@@ -122,6 +123,17 @@ Proyecto final/
         ├── services/            ventas e inventario (transacciones)
         └── utils/               ApiError, respuestas y paginación
 ```
+
+## Pruebas
+
+```bash
+cd backend
+npm test
+```
+
+Las pruebas usan la base de datos `motorcentro_test` (se crea sola con las migraciones y el seed), así no
+modifican los datos reales. Cubren autenticación, roles, catálogo, CRUD de productos, inventario, ventas,
+anulaciones, reportes, clientes y usuarios. La colección de Postman está en `backend/postman/`.
 
 ## API
 
