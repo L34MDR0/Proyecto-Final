@@ -1,0 +1,49 @@
+Ejecutando pruebas...
+
+▶ Autenticación y seguridad
+  ✔ CP-01 · Login con credenciales correctas devuelve un token JWT (63.4584ms)
+  ✔ CP-02 · Login con contraseña incorrecta responde 401 sin revelar qué falló (61.2457ms)
+  ✔ CP-03 · Ruta privada sin token responde 401 (2.3748ms)
+  ✔ CP-04 · Token alterado responde 401 TOKEN_INVALIDO (2.3015ms)
+  ✔ CP-05 · Un vendedor no puede crear productos (403) (1.8609ms)
+  ✔ CP-06 · Ruta inexistente: 404 con sesión y 401 sin sesión (no revela qué rutas existen) (2.2367ms)
+✔ Autenticación y seguridad (349.3579ms)
+▶ Catálogo público
+  ✔ CP-07 · Lista los 63 productos del catálogo sin exponer costo ni proveedor (11.1451ms)
+  ✔ CP-08 · Busca por código y filtra por categoría (7.1613ms)
+  ✔ CP-09 · Devuelve las 7 categorías activas (2.9398ms)
+✔ Catálogo público (21.5459ms)
+▶ Productos (CRUD)
+  ✔ CP-10 · Crea un producto y registra el stock inicial como movimiento (15.6383ms)
+  ✔ CP-11 · Rechaza un SKU repetido con 409 DUPLICADO (11.1525ms)
+  ✔ CP-12 · Rechaza datos inválidos con un mensaje por campo (2.2325ms)
+  ✔ CP-13 · Lee el producto con su costo (solo en el panel) (4.7807ms)
+  ✔ CP-14 · Actualiza el precio pero ignora un intento de cambiar el stock (6.4932ms)
+✔ Productos (CRUD) (40.6458ms)
+▶ Inventario
+  ✔ CP-15 · Una entrada de stock suma unidades (6.5121ms)
+  ✔ CP-16 · Un ajuste que deja el stock negativo se rechaza (409) (2.5362ms)
+✔ Inventario (9.1938ms)
+▶ Ventas
+  ✔ CP-17 · Registra una venta, descuenta el stock y genera el código V- (16.3969ms)
+  ✔ CP-18 · No permite vender más unidades que el stock (409) (2.88ms)
+  ✔ CP-19 · No permite vender un producto sin precio (400) (4.9773ms)
+  ✔ CP-20 · El reporte calcula total y ganancia de la venta (2.9032ms)
+  ✔ CP-21 · Un vendedor no puede anular ventas (403) (1.6167ms)
+  ✔ CP-22 · El administrador anula la venta y el stock se repone (9.3973ms)
+  ✔ CP-23 · Una venta anulada no se puede anular otra vez (409) (3.4456ms)
+✔ Ventas (41.957ms)
+▶ Clientes y usuarios
+  ✔ CP-24 · Registra un cliente y valida el largo del DNI (5.4377ms)
+  ✔ CP-25 · El administrador registra un usuario que luego puede iniciar sesión (119.2442ms)
+  ✔ CP-26 · Rechaza contraseñas débiles y protege al propio administrador (4.7663ms)
+  ✔ CP-27 · Desactivar un producto lo oculta del catálogo (borrado lógico) (7.7863ms)
+✔ Clientes y usuarios (137.4648ms)
+ℹ tests 27
+ℹ suites 6
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 883.074

@@ -1,0 +1,184 @@
+newman
+
+Motorcentro Pichari – API
+
+Folder 1. Autenticación
+Sub-folder Login administrador
+  POST http://localhost:4100/api/auth/login [200 OK, 529B, 156ms]
+  Pass  Responde 200
+  Pass  Responde en menos de 1 segundo
+  Pass  Devuelve token JWT
+
+Sub-folder Login vendedor
+  POST http://localhost:4100/api/auth/login [200 OK, 525B, 64ms]
+  Pass  Responde 200
+
+Sub-folder Login con contraseña incorrecta
+  POST http://localhost:4100/api/auth/login [401 Unauthorized, 358B, 59ms]
+  Pass  Responde 401
+  Pass  Código de error CREDENCIALES_INVALIDAS
+
+Sub-folder Perfil del usuario conectado
+  GET http://localhost:4100/api/auth/me [200 OK, 346B, 5ms]
+  Pass  Responde 200
+  Pass  Rol ADMIN
+
+Sub-folder Ruta privada sin token
+  GET http://localhost:4100/api/productos [401 Unauthorized, 337B, 3ms]
+  Pass  Responde 401
+  Pass  Código de error UNAUTHORIZED
+
+Folder 2. Catálogo público
+Sub-folder Salud del servidor
+  GET http://localhost:4100/api/health [200 OK, 318B, 2ms]
+  Pass  Responde 200
+  Pass  Responde en menos de 1 segundo
+
+Sub-folder Categorías
+  GET http://localhost:4100/api/catalogo/categorias [200 OK, 1.19kB, 5ms]
+  Pass  Responde 200
+  Pass  7 categorías
+
+Sub-folder Productos del catálogo
+  GET http://localhost:4100/api/catalogo/productos?page=1&limit=12 [200 OK, 12.48kB, 9ms]
+  Pass  Responde 200
+  Pass  Responde en menos de 1 segundo
+  Pass  Paginación en meta
+  Pass  No expone el costo
+
+Sub-folder Buscar por código
+  GET http://localhost:4100/api/catalogo/productos?q=LT5000i [200 OK, 1.41kB, 6ms]
+  Pass  Responde 200
+  Pass  Encuentra 1 producto
+
+Folder 3. Productos (CRUD)
+Sub-folder Crear producto
+  POST http://localhost:4100/api/productos [201 Created, 740B, 10ms]
+  Pass  Responde 201
+
+Sub-folder Crear producto con SKU repetido
+  POST http://localhost:4100/api/productos [409 Conflict, 383B, 12ms]
+  Pass  Responde 409
+  Pass  Código de error DUPLICADO
+
+Sub-folder Crear producto con datos inválidos
+  POST http://localhost:4100/api/productos [400 Bad Request, 490B, 2ms]
+  Pass  Responde 400
+  Pass  Código de error VALIDATION_ERROR
+  Pass  Detalle por campo
+
+Sub-folder Vendedor intenta crear producto
+  POST http://localhost:4100/api/productos [403 Forbidden, 345B, 2ms]
+  Pass  Responde 403
+  Pass  Código de error FORBIDDEN
+
+Sub-folder Leer producto
+  GET http://localhost:4100/api/productos/259 [200 OK, 735B, 4ms]
+  Pass  Responde 200
+  Pass  Incluye costo
+
+Sub-folder Listar productos (panel)
+  GET http://localhost:4100/api/productos?q=Postman&limit=5 [200 OK, 790B, 5ms]
+  Pass  Responde 200
+
+Sub-folder Actualizar precio
+  PUT http://localhost:4100/api/productos/259 [200 OK, 735B, 6ms]
+  Pass  Responde 200
+  Pass  Precio actualizado
+
+Folder 4. Inventario
+Sub-folder Entrada de stock
+  POST http://localhost:4100/api/inventario/movimientos [201 Created, 522B, 9ms]
+  Pass  Responde 201
+  Pass  Stock nuevo 10
+
+Sub-folder Ajuste que deja stock negativo
+  POST http://localhost:4100/api/inventario/movimientos [409 Conflict, 391B, 4ms]
+  Pass  Responde 409
+  Pass  Código de error STOCK_NEGATIVO
+
+Sub-folder Alertas de stock bajo
+  GET http://localhost:4100/api/inventario/alertas [200 OK, 8.36kB, 5ms]
+  Pass  Responde 200
+
+Sub-folder Historial de movimientos
+  GET http://localhost:4100/api/inventario/movimientos?productoId=259 [200 OK, 883B, 5ms]
+  Pass  Responde 200
+  Pass  Tiene 2 movimientos
+
+Folder 5. Ventas
+Sub-folder Registrar venta
+  POST http://localhost:4100/api/ventas [201 Created, 674B, 12ms]
+  Pass  Responde 201
+  Pass  Código V-
+  Pass  Total 150
+
+Sub-folder Venta con stock insuficiente
+  POST http://localhost:4100/api/ventas [409 Conflict, 423B, 4ms]
+  Pass  Responde 409
+  Pass  Código de error STOCK_INSUFICIENTE
+
+Sub-folder Detalle de la venta
+  GET http://localhost:4100/api/ventas/4 [200 OK, 701B, 5ms]
+  Pass  Responde 200
+
+Sub-folder Vendedor intenta anular
+  PATCH http://localhost:4100/api/ventas/4/anular [403 Forbidden, 345B, 2ms]
+  Pass  Responde 403
+
+Sub-folder Anular venta (admin)
+  PATCH http://localhost:4100/api/ventas/4/anular [200 OK, 481B, 8ms]
+  Pass  Responde 200
+  Pass  Estado ANULADA
+
+Sub-folder Anular otra vez
+  PATCH http://localhost:4100/api/ventas/4/anular [409 Conflict, 339B, 7ms]
+  Pass  Responde 409
+  Pass  Código de error VENTA_YA_ANULADA
+
+Folder 6. Reportes y limpieza
+Sub-folder Resumen del dashboard
+  GET http://localhost:4100/api/reportes/resumen [200 OK, 371B, 74ms]
+  Pass  Responde 200
+  Pass  Tiene indicadores
+
+Sub-folder Reporte de ventas
+  GET http://localhost:4100/api/reportes/ventas [200 OK, 333B, 7ms]
+  Pass  Responde 200
+
+Sub-folder Más vendidos
+  GET http://localhost:4100/api/reportes/mas-vendidos [200 OK, 270B, 4ms]
+  Pass  Responde 200
+
+Sub-folder Valor del inventario
+  GET http://localhost:4100/api/reportes/inventario [200 OK, 318B, 4ms]
+  Pass  Responde 200
+
+Sub-folder Desactivar el producto de prueba
+  DELETE http://localhost:4100/api/productos/259 [200 OK, 293B, 5ms]
+  Pass  Responde 200
+
+Sub-folder Ruta inexistente
+  GET http://localhost:4100/api/no-existe [404 Not Found, 347B, 3ms]
+  Pass  Responde 404
+  Pass  Código de error RUTA_NO_ENCONTRADA
+
+------------------------------------------------------------------
+|                         |          executed |           failed |
+--------------------------+-------------------+-------------------
+|              iterations |                 1 |                0 |
+--------------------------+-------------------+-------------------
+|                requests |                32 |                0 |
+--------------------------+-------------------+-------------------
+|            test-scripts |                32 |                0 |
+--------------------------+-------------------+-------------------
+|      prerequest-scripts |                 1 |                0 |
+--------------------------+-------------------+-------------------
+|              assertions |                59 |                0 |
+------------------------------------------------------------------
+| total run duration: 3.1s                                       |
+------------------------------------------------------------------
+| total data received: 28.67kB (approx)                          |
+------------------------------------------------------------------
+| average response time: 15ms [min: 2ms, max: 156ms, s.d.: 30ms] |
+------------------------------------------------------------------
