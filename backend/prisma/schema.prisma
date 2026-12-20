@@ -1,0 +1,186 @@
+// =============================================================
+//  Motorcentro Pichari - Modelo de datos (PostgreSQL + Prisma)
+// =============================================================
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Rol {
+  ADMIN
+  VENDEDOR
+  ALMACEN
+}
+
+enum MetodoPago {
+  EFECTIVO
+  YAPE
+  PLIN
+  TRANSFERENCIA
+  TARJETA
+}
+
+enum EstadoVenta {
+  REGISTRADA
+  ANULADA
+}
+
+enum TipoMovimiento {
+  ENTRADA
+  SALIDA
+  AJUSTE
+  ANULACION
+}
+
+model Usuario {
+  id           Int      @id @default(autoincrement())
+  nombre       String   @db.VarChar(100)
+  email        String   @unique @db.VarChar(120)
+  passwordHash String   @map("password_hash")
+  rol          Rol      @default(VENDEDOR)
+  activo       Boolean  @default(true)
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  ventas       Venta[]
+  movimientos  MovimientoInventario[]
+
+  @@map("usuarios")
+}
+
+model Categoria {
+  id        Int        @id @default(autoincrement())
+  nombre    String     @unique @db.VarChar(80)
+  slug      String     @unique @db.VarChar(80)
+  imagenUrl String?    @map("imagen_url")
+  activo    Boolean    @default(true)
+
+  productos Producto[]
+
+  @@map("categorias")
+}
+
+model Proveedor {
+  id          Int        @id @default(autoincrement())
+  ruc         String     @unique @db.Char(11)
+  razonSocial String     @map("razon_social") @db.VarChar(150)
+  contacto    String?    @db.VarChar(100)
+  telefono    String?    @db.VarChar(20)
+  email       String?    @db.VarChar(120)
+  activo      Boolean    @default(true)
+
+  productos   Producto[]
+
+  @@map("proveedores")
+}
+
+model Producto {
+  id              Int       @id @default(autoincrement())
+  sku             String    @unique @db.VarChar(30)
+  nombre          String    @db.VarChar(150)
+  marca           String    @db.VarChar(80)
+  modelo          String?   @db.VarChar(80)
+  descripcion     String?
+  caracteristicas String[]  @default([])
+  costo           Decimal   @db.Decimal(10, 2)
+  precioVenta     Decimal?  @map("precio_venta") @db.Decimal(10, 2)
+  stock           Int       @default(0)
+  stockMinimo     Int       @default(5) @map("stock_minimo")
+  ubicacion       String?   @db.VarChar(50)
+  imagenUrl       String?   @map("imagen_url")
+  imagenes        String[]  @default([])
+  destacado      Boolean   @default(false)
+  activo          Boolean   @default(true)
+  createdAt       DateTime  @default(now()) @map("created_at")
+  updatedAt       DateTime  @updatedAt @map("updated_at")
+
+  categoriaId     Int       @map("categoria_id")
+  categoria       Categoria @relation(fields: [categoriaId], references: [id])
+  proveedorId     Int?      @map("proveedor_id")
+  proveedor       Proveedor? @relation(fields: [proveedorId], references: [id])
+
+  detallesVenta   DetalleVenta[]
+  movimientos     MovimientoInventario[]
+
+  @@index([nombre])
+  @@index([marca, modelo])
+  @@index([categoriaId])
+  @@map("productos")
+}
+
+model Cliente {
+  id              Int      @id @default(autoincrement())
+  tipoDocumento   String   @default("DNI") @map("tipo_documento") @db.VarChar(3)
+  numeroDocumento String   @unique @map("numero_documento") @db.VarChar(11)
+  nombre          String   @db.VarChar(150)
+  telefono        String?  @db.VarChar(20)
+  email           String?  @db.VarChar(120)
+  direccion       String?  @db.VarChar(200)
+  createdAt       DateTime @default(now()) @map("created_at")
+
+  ventas          Venta[]
+
+  @@map("clientes")
+}
+
+model Venta {
+  id              Int          @id @default(autoincrement())
+  codigo          String       @unique @db.VarChar(20)
+  fecha           DateTime     @default(now())
+  subtotal        Decimal      @db.Decimal(10, 2)
+  descuento       Decimal      @default(0) @db.Decimal(10, 2)
+  total           Decimal      @db.Decimal(10, 2)
+  metodoPago      MetodoPago   @map("metodo_pago")
+  estado          EstadoVenta  @default(REGISTRADA)
+  motivoAnulacion String?      @map("motivo_anulacion")
+
+  clienteId       Int?         @map("cliente_id")
+  cliente         Cliente?     @relation(fields: [clienteId], references: [id])
+  usuarioId       Int          @map("usuario_id")
+  usuario         Usuario      @relation(fields: [usuarioId], references: [id])
+
+  detalles        DetalleVenta[]
+  movimientos     MovimientoInventario[]
+
+  @@index([fecha])
+  @@map("ventas")
+}
+
+model DetalleVenta {
+  id             Int      @id @default(autoincrement())
+  cantidad       Int
+  precioUnitario Decimal  @map("precio_unitario") @db.Decimal(10, 2)
+  costoUnitario  Decimal  @map("costo_unitario") @db.Decimal(10, 2)
+  subtotal       Decimal  @db.Decimal(10, 2)
+
+  ventaId        Int      @map("venta_id")
+  venta          Venta    @relation(fields: [ventaId], references: [id], onDelete: Cascade)
+  productoId     Int      @map("producto_id")
+  producto       Producto @relation(fields: [productoId], references: [id])
+
+  @@map("detalle_venta")
+}
+
+model MovimientoInventario {
+  id            Int            @id @default(autoincrement())
+  tipo          TipoMovimiento
+  cantidad      Int
+  stockAnterior Int            @map("stock_anterior")
+  stockNuevo    Int            @map("stock_nuevo")
+  motivo        String?        @db.VarChar(200)
+  fecha         DateTime       @default(now())
+
+  productoId    Int            @map("producto_id")
+  producto      Producto       @relation(fields: [productoId], references: [id])
+  usuarioId     Int            @map("usuario_id")
+  usuario       Usuario        @relation(fields: [usuarioId], references: [id])
+  ventaId       Int?           @map("venta_id")
+  venta         Venta?         @relation(fields: [ventaId], references: [id])
+
+  @@index([productoId, fecha])
+  @@map("movimientos_inventario")
+}
