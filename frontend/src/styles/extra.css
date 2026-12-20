@@ -144,3 +144,11 @@
   }
   .site .nav.nav-open a { padding: 10px 0; }
 }
+
+/* Botón de texto dentro de tablas (ej. activar/desactivar usuario) */
+.admin .link-btn {
+  display: block; margin-top: 6px; padding: 0; border: 0; background: none;
+  color: var(--navy, #12263f); font-size: 12px; font-weight: 600; text-decoration: underline; cursor: pointer;
+}
+.admin .tabla-usuarios table { min-width: 0; }
+.admin .tabla-usuarios td { overflow-wrap: anywhere; }

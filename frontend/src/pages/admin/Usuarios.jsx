@@ -62,9 +62,9 @@ export default function Usuarios() {
       {usuarios.error && <p className="form-msg">{usuarios.error.message}</p>}
       <section className="grid-two">
         <Panel wide label="ACCESOS" titulo="Usuarios del sistema">
-          <div className="table-wrap">
+          <div className="table-wrap tabla-usuarios">
             <table>
-              <thead><tr><th>Nombre</th><th>Correo</th><th>Rol</th><th>Estado</th><th></th></tr></thead>
+              <thead><tr><th>Nombre</th><th>Correo</th><th>Rol</th><th>Estado</th></tr></thead>
               <tbody>
                 {(usuarios.data || []).map((u) => (
                   <tr key={u.id}>
@@ -73,10 +73,8 @@ export default function Usuarios() {
                     <td>{u.rol}</td>
                     <td>
                       <span className={`badge ${u.activo ? 'ok' : 'danger'}`}>{u.activo ? 'Activo' : 'Inactivo'}</span>
-                    </td>
-                    <td>
                       {u.id !== user?.id && !usuarios.demo && (
-                        <button onClick={() => cambiarEstado(u)}>{u.activo ? 'Desactivar' : 'Activar'}</button>
+                        <button className="link-btn" onClick={() => cambiarEstado(u)}>{u.activo ? 'Desactivar' : 'Activar'}</button>
                       )}
                     </td>
                   </tr>
