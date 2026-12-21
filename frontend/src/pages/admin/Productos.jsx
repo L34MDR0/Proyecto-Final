@@ -56,7 +56,7 @@ export default function Productos() {
         <div className="table-wrap">
           <table>
             <thead>
-              <tr><th>Producto</th><th>Marca / modelo</th><th>Categoría</th><th>Costo</th><th>Precio</th><th>Stock</th><th>Estado</th><th></th></tr>
+              <tr><th>Producto</th><th>Marca / modelo</th><th>Categoría</th><th>Costo</th><th>Precio</th><th>Stock</th><th className="row-actions">Estado</th></tr>
             </thead>
             <tbody>
               {(productos.data || []).map((p) => (
@@ -67,8 +67,8 @@ export default function Productos() {
                   <td>{soles(p.costo)}</td>
                   <td>{soles(p.precioVenta)}</td>
                   <td>{p.stock}</td>
-                  <td><StockBadge stock={p.stock} stockMinimo={p.stockMinimo} /></td>
                   <td className="row-actions">
+                    <StockBadge stock={p.stock} stockMinimo={p.stockMinimo} />
                     <Link to={`/admin/productos/${p.id}/editar`}>Editar</Link>
                     <button onClick={() => desactivar(p)}>Desactivar</button>
                   </td>

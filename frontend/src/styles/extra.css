@@ -152,3 +152,16 @@
 }
 .admin .tabla-usuarios table { min-width: 0; }
 .admin .tabla-usuarios td { overflow-wrap: anywhere; }
+
+/* Las acciones de cada fila (Anular, Editar…) quedan fijas a la derecha: en pantallas
+   angostas la tabla se desplaza, pero los botones siempre se ven */
+.admin .table-wrap th.row-actions, .admin .table-wrap td.row-actions { position: sticky; right: 0; background: #fff; }
+.admin td.row-actions .badge { margin-right: 10px; }
+.admin .row-actions .btn-anular {
+  padding: 6px 12px; border: 1px solid #c0392b; border-radius: 8px; background: #fff; color: #c0392b; font-weight: 600; cursor: pointer;
+}
+.admin .row-actions .btn-anular:hover { background: #c0392b; color: #fff; }
+@media (max-width: 600px) {
+  .admin .table-wrap td.row-actions { white-space: normal; max-width: 125px; }
+  .admin td.row-actions a, .admin td.row-actions button { display: block; margin: 6px 0 0; }
+}
